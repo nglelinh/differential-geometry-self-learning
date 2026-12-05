@@ -63,10 +63,12 @@ Bây giờ, thay vì xét đường xoắn ốc kéo dài vô hạn, hãy xét m
 
 Với một đường tròn phẳng, tổng góc quay đúng bằng $$2\pi$$ ($$360^\circ$$). Với đường cong đóng bất kỳ trong không gian 3 chiều, kết quả được phát biểu qua định lý sau:
 
+<div class="textbook-theorem" markdown="1">
 **Định lý Fenchel (1929):**
 Tổng độ cong của bất kỳ đường cong đóng đơn, chính quy nào trong không gian luôn lớn hơn hoặc bằng $$2\pi$$:
 $$ \int_0^L \kappa(s) ds \geq 2\pi $$
 Dấu bằng xảy ra khi và chỉ khi đường cong đó là một đường cong phẳng và lồi (chẳng hạn đường tròn hoặc elip).
+</div>
 
 **Ý nghĩa:** Không có đường cong đóng nào có tổng độ cong nhỏ hơn $$2\pi$$; các đường cong phẳng lồi (như đường tròn) đạt giá trị cực tiểu này.
 

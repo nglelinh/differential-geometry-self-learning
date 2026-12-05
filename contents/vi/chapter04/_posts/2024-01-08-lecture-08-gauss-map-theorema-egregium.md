@@ -168,7 +168,9 @@ Tính từng bước bằng tay:
 Hai bề mặt $$S_1$$ và $$S_2$$ được gọi là *đẳng cự* (isometric) nếu tồn tại một vi đồng phôi $$\varphi: S_1 \to S_2$$ bảo toàn độ dài của mọi đường cong.
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả trực tiếp của Theorema Egregium:** Nếu hai bề mặt đẳng cự (hoặc đẳng cự cục bộ), chúng phải có cùng độ cong Gauss tại các điểm tương ứng.
+</div>
 
 **Ví dụ:**
 - Mặt phẳng và mặt trụ là đẳng cự cục bộ (có thể cuộn giấy phẳng thành mặt trụ), và cả hai đều có $$K = 0$$.

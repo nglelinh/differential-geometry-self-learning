@@ -134,8 +134,10 @@ Cho $$(M, g)$$ là một đa tạp Riemann liên thông. Ba mệnh đề sau là
 3. Mọi tập con đóng và bị chặn của $$M$$ đều compact (tính chất Heine–Borel).
 </div>
 
+<div class="textbook-theorem" markdown="1">
 **Hệ quả quan trọng:**
 Nếu $$M$$ đầy đủ và liên thông, thì với hai điểm bất kỳ $$p, q \in M$$, luôn *tồn tại* ít nhất một đường trắc địa nối $$p$$ và $$q$$ có độ dài bằng đúng khoảng cách $$d(p, q)$$ (đường ngắn nhất toàn cục).
+</div>
 
 ---
 

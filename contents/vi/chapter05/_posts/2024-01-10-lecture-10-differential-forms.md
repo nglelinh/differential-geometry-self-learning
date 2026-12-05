@@ -154,10 +154,12 @@ d\omega = \sum_j \frac{\partial f_{i_1 \cdots i_k}}{\partial x^j} \, dx^j \wedge
 $$
 </div>
 
+<div class="textbook-statement" markdown="1">
 **Tính chất quan trọng:**
 
 1. **Quy tắc Leibniz phân bậc:** $$d(\alpha \wedge \beta) = d\alpha \wedge \beta + (-1)^k \alpha \wedge d\beta$$, nếu $$\alpha$$ là $$k$$-form.
 2. **$$d^2 = 0$$:** $$d(d\omega) = 0$$ với mọi dạng vi phân $$\omega$$.
+</div>
 
 **Ví dụ trong $$\mathbb{R}^3$$:**
 

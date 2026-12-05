@@ -41,9 +41,11 @@ Trên đa tạp $$M$$, một trường covector trơn gọi là **1-dạng** (th
 
 ### 2.1. Quan điểm 1: "Dụng cụ đo" tuyến tính
 
+<div class="textbook-definition" markdown="1">
 **Định nghĩa hình thức:** Một covector $$\alpha \in V^*$$ là một **hàm tuyến tính** từ không gian vector $$V$$ vào tập số thực $$\mathbb{R}$$:
 $$ \alpha: V \to \mathbb{R} $$
 $$ \alpha(a\mathbf{u} + b\mathbf{v}) = a\alpha(\mathbf{u}) + b\alpha(\mathbf{v}) $$
+</div>
 
 **Ví dụ thực tế:**
 - **Vector** $$\mathbf{v} = (2, 3)$$: Số lượng hàng mua là 2 kg táo và 3 kg cam.
@@ -251,9 +253,11 @@ Covector không đồng nhất với vector: chúng thuộc về không gian đ�
 - Hình học symplectic
 - Cơ học Hamilton
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc cần nhớ:**
 - Vector: Chỉ số trên ($$v^i$$), biến đổi ngược chiều với cơ sở.
 - Covector: Chỉ số dưới ($$\alpha_i$$), biến đổi cùng chiều với cơ sở.
+</div>
 
 ---
 *Bài tiếp theo sẽ khám phá Differential Forms — sự tổng quát hóa của covector lên các bậc cao hơn!*
