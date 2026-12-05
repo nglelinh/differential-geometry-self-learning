@@ -1,0 +1,12 @@
+{%- comment -%}
+  Short plain-text excerpt that never cuts inside \( ... \) math.
+  Usage: {% include safe_excerpt.html text=lecture.excerpt %}
+{%- endcomment -%}
+{%- assign se_t = include.text | strip_html | truncatewords: 40 -%}
+{%- assign se_open = se_t | split: '\(' | size -%}
+{%- assign se_close = se_t | split: '\)' | size -%}
+{%- if se_open != se_close -%}
+  {%- assign se_parts = se_t | split: '\(' -%}
+  {%- assign se_keep = se_parts | size | minus: 1 -%}
+  {%- for se_p in se_parts limit: se_keep -%}{%- unless forloop.first -%}\({%- endunless -%}{{ se_p }}{%- endfor -%}…
+{%- else -%}{{ se_t }}{%- endif -%}

@@ -102,7 +102,7 @@ Hãy tự tay kiểm tra hai ví dụ số cụ thể để thấy phép tái th
 Ngay khi chuyển sang tham số $$s$$, mọi gia tốc ảo biến mất sạch, trả lại đúng bản chất phẳng $$\alpha''(s) = \mathbf{0}$$ của đoạn thẳng!
 
 ### Ví dụ cầm tay 2: Kiểm chứng $$\|\mathbf{T}\| = 1$$ và $$\mathbf{T} \perp \mathbf{T}'$$ trên đường xoắn ốc $$(3\cos t, 3\sin t, 4t)$$
-1. Từ Bài 1, tốc độ là hằng số $$c = \sqrt{3^2 + 4^2} = 5 \implies s(t) = 5t \implies t = s/5$.
+1. Từ Bài 1, tốc độ là hằng số $$c = \sqrt{3^2 + 4^2} = 5 \implies s(t) = 5t \implies t = s/5$$.
 2. Viết lại theo $$s$$: $$\alpha(s) = \left(3\cos\frac{s}{5},\ 3\sin\frac{s}{5},\ \frac{4s}{5}\right)$$.
 3. Đạo hàm lần 1 (tiếp tuyến đơn vị $$\mathbf{T}$$):
    $$

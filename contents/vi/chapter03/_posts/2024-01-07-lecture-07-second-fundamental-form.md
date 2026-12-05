@@ -100,7 +100,7 @@ Trung bình cộng của hai độ cong chính liên hệ trực tiếp với b�
 
 ### Mẫu 1: Paraboloid tròn xoay $$z = x^2 + y^2$$ tại gốc $$(0, 0)$$
 Tham số hóa $$\mathbf{r}(u, v) = (u, v, u^2 + v^2)$$. Tính các đạo hàm riêng tại $$(u, v) = (0, 0)$$:
-- $$\mathbf{r}_u = (1, 0, 2u) \Big|_{(0,0)} = (1, 0, 0)$$, $$\quad \mathbf{r}_v = (0, 1, 2v) \Big|_{(0,0)} = (0, 1, 0)$$.
+- $$\mathbf{r}_u = (1, 0, 2u) \Big\vert _{(0,0)} = (1, 0, 0)$$, $$\quad \mathbf{r}_v = (0, 1, 2v) \Big\vert _{(0,0)} = (0, 1, 0)$$.
 - Do đó $$E = 1, F = 0, G = 1$$, và vector pháp tuyến đơn vị hướng lên là $$\mathbf{n} = \frac{\mathbf{r}_u \times \mathbf{r}_v}{\|\mathbf{r}_u \times \mathbf{r}_v\|} = (0, 0, 1)$$.
 - Đạo hàm cấp hai: $$\mathbf{r}_{uu} = (0, 0, 2)$$, $$\mathbf{r}_{uv} = (0, 0, 0)$$, $$\mathbf{r}_{vv} = (0, 0, 2)$$.
 - Chiếu lên $$\mathbf{n} = (0, 0, 1)$$:

@@ -104,7 +104,7 @@ Suppose a mobile robot or tool tip moves along a curve at speed $$v(t) = \|\dot{
 $$
 \mathbf{a}(t) = \ddot{\gamma}(t) = \underbrace{\dot{v}\,\mathbf{T}}_{\text{speeding up / braking}} + \underbrace{\kappa v^2\,\mathbf{N}}_{\text{sideways turning force}}.
 $$
-Plug in concrete numbers! Suppose your robot’s motors can safely sustain a maximum lateral acceleration of $$a_{\max} = 4\text{ m/s}^2$:
+Plug in concrete numbers! Suppose your robot’s motors can safely sustain a maximum lateral acceleration of $$a_{\max} = 4\text{ m/s}^2$$:
 - At speed $$v = 2\text{ m/s}$$, the allowable curvature is $$\kappa \le \frac{4}{2^2} = 1.0\text{ m}^{-1}$$ (minimum turning radius $$R_{\min} = 1.0\text{ m}$$).
 - Double the speed to $$v = 4\text{ m/s}$$, and the allowable curvature plummets by a factor of **4** to $$\kappa \le \frac{4}{4^2} = 0.25\text{ m}^{-1}$$ (minimum turning radius $$R_{\min} = 4.0\text{ m}$$)!
 
