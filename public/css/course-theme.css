@@ -685,3 +685,11 @@ a.sidebar-nav-item:focus {
 .sidebar-toc {
   display: none !important;
 }
+
+/* ── Reel (vertical 9:16 video) ── */
+.reel-video { text-align: center; margin: 1.5rem 0; }
+.reel-video video {
+  width: 100%; max-width: 360px; height: auto; aspect-ratio: 9 / 16;
+  border-radius: 8px; background: #0e0e10;
+}
+.reel-video .reel-caption { margin: 0.5rem auto 0; max-width: 36rem; font-size: 0.92rem; color: #4b5563; }

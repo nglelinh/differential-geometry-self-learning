@@ -78,6 +78,17 @@ Các hệ số $$\Gamma^i_{jk}$$ chính là ký hiệu Christoffel. Chúng khôn
 > - $$\Gamma^i_{jk} V^k$$: phần đóng góp do các vector cơ sở của hệ tọa độ thay đổi hướng từ điểm này sang điểm khác.
 > Cộng hai phần này lại cho ta tốc độ biến thiên thực sự của vector, độc lập với cách chọn hệ tọa độ.
 
+<div class="textbook-statement" markdown="1">
+**Ghi nhớ (đạo hàm hiệp biến trong toạ độ cực):**
+- Khung cơ sở cực đổi theo điểm: $$\partial_\theta e_r = \tfrac{1}{r}\, e_\theta$$, $$\partial_\theta e_\theta = -r\, e_r$$, $$\partial_r e_\theta = \tfrac{1}{r}\, e_\theta$$, $$\partial_r e_r = 0$$. Vì vậy chỉ có ba ký hiệu Christoffel khác $$0$$: $$\Gamma^r_{\theta\theta} = -r$$ và $$\Gamma^\theta_{r\theta} = \Gamma^\theta_{\theta r} = \tfrac{1}{r}$$.
+- Với $$V = \theta\, e_\theta$$ đi trên đường tròn $$r = \text{hằng}$$ (tham số $$\theta$$): đạo hàm theo lưới chỉ là $$e_\theta$$, còn đạo hàm hiệp biến là $$\dfrac{DV}{d\theta} = e_\theta - r\theta\, e_r$$.
+- Vector cố định của mặt phẳng có $$\dfrac{DV}{d\lambda} = 0$$ dù các thành phần cực của nó thay đổi: phần đổi số và phần Christoffel triệt tiêu nhau.
+</div>
+
+### Video ngắn: Đạo hàm hiệp biến — khung cơ sở đổi theo điểm
+
+{% include reel.html src="covariant-derivative-polar.mp4" caption="Một mũi tên cố định đi quanh vòng tròn: thành phần cực đổi, nhưng đạo hàm thật bằng 0. Khung cực e_r (dài 1), e_θ (dài r) đổi theo điểm; quy tắc tích dV = dVᵏ eₖ + Vᵏ deₖ tách thành tam giác vector với số hạng hiệu chỉnh. Đo de_j theo từng hướng ra 8 ký hiệu Christoffel, chỉ còn Γʳ_θθ = −r, Γᶿ_rθ = Γᶿ_θr = 1/r. Ví dụ V = θ e_θ trên r = 2: DV/dθ = e_θ − rθ e_r, khớp đạo hàm số trong toạ độ Descartes. Vận chuyển song song (hai phần triệt tiêu), đường thẳng trong toạ độ cực (r̈ = rθ̇²), và tam giác 90°–90°–90° trên mặt cầu làm mũi tên quay 90°. Bản im lặng." %}
+
 ## 3. Định nghĩa Hình thức và Ký hiệu
 
 ### 3.1. Liên kết Affine (Affine Connection)

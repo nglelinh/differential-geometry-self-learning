@@ -12,3 +12,7 @@ __pycache__/
 *.pyc
 .dev.vars
 .wrangler/
+
+# Manim reel build state
+manim/reels/_parts/
+manim/reels/media/

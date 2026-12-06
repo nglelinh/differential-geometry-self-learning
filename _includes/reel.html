@@ -1,0 +1,13 @@
+{% comment %}
+  Vertical 9:16 reel rendered from manim/reels/.
+  Usage: {% include reel.html src="my-reel.mp4" caption="Một câu mô tả video." %}
+  src is a file name in public/videos/reels/ (or a full URL). caption is optional.
+{% endcomment %}
+{% assign reel_src = include.src %}
+{% unless reel_src contains "://" %}
+  {% assign reel_src = "/public/videos/reels/" | append: include.src | relative_url %}
+{% endunless %}
+<div class="reel-video">
+  <video controls playsinline preload="metadata" src="{{ reel_src }}"{% if include.poster %} poster="{{ include.poster | relative_url }}"{% endif %}></video>
+  {% if include.caption %}<p class="reel-caption">{{ include.caption }}</p>{% endif %}
+</div>
