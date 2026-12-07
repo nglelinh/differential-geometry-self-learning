@@ -38,11 +38,6 @@
       <div class="sidebar-chapter-head">
         <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
           {{ node.chapter }}. {{ node.title }}
-          {% if node.lesson_type == 'required' %}
-          <span class="lesson-badge required">{% t required %}</span>
-          {% elsif node.lesson_type == 'optional' %}
-          <span class="lesson-badge optional">{% t optional %}</span>
-          {% endif %}
         </a>
         {% if lectures.size > 0 %}
         <label class="sidebar-chapter-toggle" for="sidebar-chapter-{{ current_lang }}-{{ node.chapter }}">
@@ -58,9 +53,6 @@
         {% for lecture in lectures %}
         <a class="sidebar-nav-item sidebar-lesson{% if page.url == lecture.url %} active{% endif %}" href="{{ lecture.url | absolute_url }}">
           {{ lecture.title }}
-          {% if lecture.lesson_type == 'optional' %}
-          <span class="lesson-badge optional">{% t optional %}</span>
-          {% endif %}
         </a>
         {% endfor %}
       </div>
