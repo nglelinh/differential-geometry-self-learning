@@ -124,4 +124,3 @@ owner: "differential-geometry Course"
 For the most up-to-date resources and research, check:
 - [ArXiv.org](https://arxiv.org/) for latest papers
 - [Papers with Code](https://paperswithcode.com/) for implementations
-- Course GitHub repository for code examples and notebooks
