@@ -196,12 +196,6 @@ Mỗi bài giảng đi theo thứ tự:
 - **O'Neill, B.**, *Elementary Differential Geometry* (dễ tiếp cận)
 - **Kobayashi & Nomizu**, *Foundations of Differential Geometry* (nâng cao)
 
-## Tác giả và liên hệ
-
-Khóa học do **Nguyễn Lê Linh** biên soạn. Có câu hỏi hoặc góp ý về nội dung, bạn vào [clan Mezon của các khóa học toán](https://mezon.ai/invite/2129788545399787520) hoặc gửi email tới [nglelinh@gmail.com](mailto:nglelinh@gmail.com).
-
----
-
 ## Bắt đầu ngay
 
 <div style="text-align: center; margin: 3em 0;">
