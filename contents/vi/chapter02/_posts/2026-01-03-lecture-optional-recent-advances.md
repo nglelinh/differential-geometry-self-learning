@@ -11,7 +11,7 @@ lesson_type: optional
 ## Tổng quan
 
 Trong gần nửa thế kỷ, đồ họa 3D gần như đồng nghĩa với **lưới tam giác (triangle meshes)** — hàng triệu mảnh tam giác phẳng ghép lại để xấp xỉ bề mặt cong. Thế nhưng chỉ trong giai đoạn 2021–2024, thị giác 3D và đồ họa máy tính đã trải qua hai cú xoay chuyển ngoạn mục quay trở lại tận gốc của Chương 2:
-- **Bề mặt ẩn thần kinh (NeuS, 2021–2024):** thay vì lưu đỉnh và tam giác, mạng nơ-ron học một **hàm khoảng cách có dấu (SDF)** để bề mặt hiện ra đúng là *tập mức không* $$f^{-1}(0)$$.
+- **Bề mặt ẩn thần kinh (NeuS, 2021–2024):** thay vì lưu đỉnh và tam giác, mạng nơ-ron học một **hàm khoảng cách có dấu (SDF)** để bề mặt hiện ra đúng là *tập đồng mức không* $$f^{-1}(0)$$.
 - **3D và 2D Gaussian Splatting (2023–2024):** biểu diễn cả cảnh 3D bằng hàng trăm nghìn đĩa elip mờ có thể tối ưu trực tiếp — đủ nhanh để kết xuất thời gian thực — rồi ép dẹt chúng sát mặt phẳng tiếp tuyến để lấy lại hình học chính xác.
 
 Bài đọc thêm này không đi vào chi tiết lập trình GPU, mà nối trực tiếp câu hỏi kinh điển của Bài 5 (*thế nào là một bề mặt chính quy?*) với hai cuộc cách mạng biểu diễn bề mặt hiện đại ấy.
@@ -25,10 +25,10 @@ Bài đọc thêm này không đi vào chi tiết lập trình GPU, mà nối tr
 Để nhìn xuyên qua các thuật ngữ đồ họa AI và thấy đúng toán học của Chương 2 đằng sau chúng, hãy nắm ba trụ cột:
 
 ### 1. Hàm Khoảng cách Có dấu (SDF) và Phương trình Eikonal
-Một **SDF** gán cho mỗi điểm $$\mathbf{x} \in \mathbb{R}^3$$ khoảng cách ngắn nhất từ $$\mathbf{x}$$ tới bề mặt (mang dấu âm nếu ở trong vật thể, dương nếu ở ngoài, và bằng $$0$$ ngay trên bề mặt). Nhờ Định lý Hàm Ẩn (Bài 0.2), chỉ cần $$\nabla \mathrm{SDF} \neq \mathbf{0}$$ trên tập mức không, ta tự động có một bề mặt chính quy với pháp tuyến đơn vị $$\mathbf{n} = \nabla \mathrm{SDF}$$ (vì SDF chuẩn luôn thỏa **phương trình Eikonal** $$\|\nabla \mathrm{SDF}\| = 1$$!).
+Một **SDF** gán cho mỗi điểm $$\mathbf{x} \in \mathbb{R}^3$$ khoảng cách ngắn nhất từ $$\mathbf{x}$$ tới bề mặt (mang dấu âm nếu ở trong vật thể, dương nếu ở ngoài, và bằng $$0$$ ngay trên bề mặt). Nhờ Định lý Hàm Ẩn (Bài 0.2), chỉ cần $$\nabla \mathrm{SDF} \neq \mathbf{0}$$ trên tập đồng mức không, ta tự động có một bề mặt chính quy với pháp tuyến đơn vị $$\mathbf{n} = \nabla \mathrm{SDF}$$ (vì SDF chuẩn luôn thỏa **phương trình Eikonal** $$\|\nabla \mathrm{SDF}\| = 1$$!).
 
 ### 2. NeuS — Khử lệch hình học trong Kết xuất Thể tích
-Trong kết xuất thể tích (như NeRF), tia sáng đi qua đám mây mật độ mờ. Nếu gắn mật độ trực tiếp vào SDF một cách ngây thơ, trọng số tích lũy sẽ bị lệch khỏi mặt mức không $$f = 0$$. **NeuS** thiết kế hàm mật độ dựa trên đạo hàm của hàm logistic sao cho đỉnh trọng số rơi *đúng tuyệt đối* lên mặt mức không, biến ảnh đa góc nhìn thành bề mặt hình học sắc nét.
+Trong kết xuất thể tích (như NeRF), tia sáng đi qua đám mây mật độ mờ. Nếu gắn mật độ trực tiếp vào SDF một cách ngây thơ, trọng số tích lũy sẽ bị lệch khỏi mặt đồng mức không $$f = 0$$. **NeuS** thiết kế hàm mật độ dựa trên đạo hàm của hàm logistic sao cho đỉnh trọng số rơi *đúng tuyệt đối* lên mặt đồng mức không, biến ảnh đa góc nhìn thành bề mặt hình học sắc nét.
 
 ### 3. 3D và 2D Gaussian Splatting — Trở về với Mặt phẳng Tiếp tuyến
 **3D Gaussian Splatting (2023)** thay mạng nơ-ron chậm bằng hàng trăm nghìn khối elipxôit 3D mang màu sắc và độ mờ, chiếu thẳng lên màn hình ở tốc độ trên 100 khung hình/giây. Tuy nhiên các khối 3D "bồng bềnh" khó xác định pháp tuyến bề mặt chính xác — nên **2D Gaussian Splatting (2024)** ép dẹt một trục của ma trận hiệp phương sai $$\Sigma$$ về $$0$$, biến mỗi phần tử thành một **mảnh đĩa tiếp tuyến 2D** áp sát bề mặt!
@@ -37,7 +37,7 @@ Trong kết xuất thể tích (như NeRF), tia sáng đi qua đám mây mật �
 
 ## Giải thích trực quan
 
-Hãy nhớ lại hình ảnh mặt phẳng tiếp tuyến áp sát một điểm trên quả địa cầu. Một hàm khoảng cách có dấu (SDF) học bằng mạng nơ-ron tiếp cận bề mặt theo hướng ẩn: nó gán cho mỗi điểm trong $$\mathbb{R}^3$$ một số thực — âm ở bên trong vật thể, dương ở bên ngoài — và bề mặt chính là tập các điểm có giá trị bằng không. Nếu hàm trơn và gradient khác không trên tập mức không, định lý hàm ẩn (ở bài giải tích đa biến) đảm bảo tập mức không là một bề mặt chính quy đúng theo định nghĩa đã học, với vector pháp tuyến đơn vị là $$\nabla \mathrm{SDF}/\|\nabla \mathrm{SDF}\|$$.
+Hãy nhớ lại hình ảnh mặt phẳng tiếp tuyến áp sát một điểm trên quả địa cầu. Một hàm khoảng cách có dấu (SDF) học bằng mạng nơ-ron tiếp cận bề mặt theo hướng ẩn: nó gán cho mỗi điểm trong $$\mathbb{R}^3$$ một số thực — âm ở bên trong vật thể, dương ở bên ngoài — và bề mặt chính là tập các điểm có giá trị bằng không. Nếu hàm trơn và gradient khác không trên tập đồng mức không, định lý hàm ẩn (ở bài giải tích đa biến) đảm bảo tập đồng mức không là một bề mặt chính quy đúng theo định nghĩa đã học, với vector pháp tuyến đơn vị là $$\nabla \mathrm{SDF}/\|\nabla \mathrm{SDF}\|$$.
 
 Trong khi đó, Gaussian splatting có thể hình dung như việc phủ bề mặt vật thể bằng rất nhiều đĩa elip mờ, mỗi phần tử có tâm, ma trận hiệp phương sai (quyết định hình dạng elip), màu sắc và độ trong suốt. Khi chiếu lên camera, chúng chồng chập tạo thành hình ảnh. Để tái tạo đúng *hình học* bề mặt, các phần tử Gaussian cần nằm sát bề mặt thay vì phân tán lơ lửng trong thể tích. Đó là lý do các biến thể năm 2024 tập trung ép các phần tử Gaussian sát về bề mặt thực — tức quay trở về đúng bản chất của các mảnh mặt phẳng tiếp tuyến.
 
@@ -47,8 +47,8 @@ Trong khi đó, Gaussian splatting có thể hình dung như việc phủ bề m
 ## Định nghĩa hình thức và ký hiệu
 
 <div class="textbook-definition" markdown="1">
-**Định nghĩa (bề mặt dưới dạng tập mức).**
-Nếu $$f:\mathbb{R}^3\to\mathbb{R}$$ thuộc lớp $$C^1$$ và tại $$p$$ ta có $$f(p)=0$$, $$\nabla f(p)\neq 0$$, thì trong một lân cận của $$p$$, tập mức $$f^{-1}(0)$$ là một bề mặt chính quy. Vector pháp tuyến đơn vị tại $$p$$ được cho bởi $$\mathbf{n}=\nabla f/\|\nabla f\|$$.
+**Định nghĩa (bề mặt dưới dạng tập đồng mức).**
+Nếu $$f:\mathbb{R}^3\to\mathbb{R}$$ thuộc lớp $$C^1$$ và tại $$p$$ ta có $$f(p)=0$$, $$\nabla f(p)\neq 0$$, thì trong một lân cận của $$p$$, tập đồng mức $$f^{-1}(0)$$ là một bề mặt chính quy. Vector pháp tuyến đơn vị tại $$p$$ được cho bởi $$\mathbf{n}=\nabla f/\|\nabla f\|$$.
 </div>
 
 <div class="textbook-definition" markdown="1">
@@ -60,7 +60,7 @@ $$
 Khi một trục chính của $$\Sigma$$ bị ép rất nhỏ so với hai trục còn lại, phân bố này trở thành một mảnh dẹt áp sát mặt phẳng tiếp tuyến.
 </div>
 
-NeuS chỉ ra rằng nếu gắn mật độ thể tích vào hàm SDF một cách trực tiếp trong kết xuất thể tích cổ điển, vị trí bề mặt tái tạo sẽ bị lệch khỏi tập mức không. Công thức trọng số hiệu chỉnh của NeuS khử sai số bậc nhất này, cho thấy việc tạo ra "ảnh hiển thị tốt" không tự động đảm bảo "hình học bề mặt chính xác".
+NeuS chỉ ra rằng nếu gắn mật độ thể tích vào hàm SDF một cách trực tiếp trong kết xuất thể tích cổ điển, vị trí bề mặt tái tạo sẽ bị lệch khỏi tập đồng mức không. Công thức trọng số hiệu chỉnh của NeuS khử sai số bậc nhất này, cho thấy việc tạo ra "ảnh hiển thị tốt" không tự động đảm bảo "hình học bề mặt chính xác".
 
 ---
 
@@ -86,7 +86,7 @@ Xét phần tử Gaussian đặt tại tâm $$\boldsymbol{\mu} = (0, 0, 0)$$ v�
 $$
 \Sigma = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 0.01 \end{pmatrix} \implies \Sigma^{-1} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 100 \end{pmatrix}.
 $$
-Xét mặt mức mật độ $$(\mathbf{x} - \boldsymbol{\mu})^\top \Sigma^{-1} (\mathbf{x} - \boldsymbol{\mu}) = 1$$:
+Xét mặt đồng mức mật độ $$(\mathbf{x} - \boldsymbol{\mu})^\top \Sigma^{-1} (\mathbf{x} - \boldsymbol{\mu}) = 1$$:
 $$
 x^2 + y^2 + 100 z^2 = 1 \iff \frac{x^2}{1^2} + \frac{y^2}{1^2} + \frac{z^2}{(0.1)^2} = 1.
 $$
@@ -123,7 +123,7 @@ Trong thị giác máy tính, tái tạo bề mặt 3D từ nhiều góc chụp 
 
 **Bài 1.** Xét mặt cầu cho bởi phương trình ẩn $$f(x,y,z)=x^2+y^2+z^2-1=0$$. Tại một điểm trên mặt cầu, phác họa vector $$\nabla f$$ và mặt phẳng tiếp tuyến, đồng thời giải thích vì sao $$\nabla f\neq 0$$ tại mọi điểm của mặt cầu đơn vị.
 
-**Bài 2.** Nếu một mô hình học SDF cho ra $$\nabla f \approx 0$$ trên một vùng của tập mức không, định lý hàm ẩn cho biết điều gì? Vùng đó có thể tương ứng với những đặc trưng hình học không trơn nào (như cạnh sắc, đỉnh nhọn hay tự cắt)?
+**Bài 2.** Nếu một mô hình học SDF cho ra $$\nabla f \approx 0$$ trên một vùng của tập đồng mức không, định lý hàm ẩn cho biết điều gì? Vùng đó có thể tương ứng với những đặc trưng hình học không trơn nào (như cạnh sắc, đỉnh nhọn hay tự cắt)?
 
 **Bài 3.** Phân biệt bằng lời giữa *ảnh hiển thị tốt từ một góc nhìn* và *bề mặt hình học đúng*. Giải thích vì sao 3D Gaussian Splatting có lợi thế về tốc độ kết xuất nhưng thường kém chính xác hơn SDF về hình học bề mặt, và vì sao các nghiên cứu năm 2024 tìm cách khắc phục hạn chế này.
 

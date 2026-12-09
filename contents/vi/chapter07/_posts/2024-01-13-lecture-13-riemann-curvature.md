@@ -42,7 +42,7 @@ Giả sử bạn đi theo một vòng kín nhỏ trên bề mặt, mang theo m�
 - Nếu bề mặt phẳng: khi trở về điểm xuất phát, vector giữ nguyên hướng ban đầu.
 - Nếu bề mặt cong (như mặt cầu): khi trở về, vector bị lệch đi một góc $$\alpha$$.
 
-Góc lệch này tỉ lệ với diện tích của vòng kín và độ cong của bề mặt tại vùng đó. Tensor Riemann chính là ánh xạ đa tuyến tính đo độ lệch này đối với mọi hướng dịch chuyển và mọi mặt phẳng cắt có thể.
+Góc lệch này tỷ lệ với diện tích của vòng kín và độ cong của bề mặt tại vùng đó. Tensor Riemann chính là ánh xạ đa tuyến tính đo độ lệch này đối với mọi hướng dịch chuyển và mọi mặt phẳng cắt có thể.
 
 > [!TIP]
 > **Hình dung "Đi bộ với la bàn":**

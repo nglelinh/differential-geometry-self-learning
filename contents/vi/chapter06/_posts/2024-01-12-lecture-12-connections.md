@@ -197,7 +197,7 @@ $$
 ## 4. Hình ảnh minh họa
 
 ![Vận chuyển song song trên mặt cầu](https://upload.wikimedia.org/wikipedia/commons/7/7d/Parallel_Transport.svg)
-*Hình 1: Vận chuyển song song một vector dọc theo một đường kín trên mặt cầu. Vector xuất phát từ Bắc Cực, đi xuống Xích đạo, đi dọc Xích đạo rồi quay về Bắc Cực. Khi trở lại, vector bị xoay đi một góc $$\alpha$$ tỉ lệ với diện tích miền bao quanh — minh họa trực quan cho độ cong.*
+*Hình 1: Vận chuyển song song một vector dọc theo một đường kín trên mặt cầu. Vector xuất phát từ Bắc Cực, đi xuống Xích đạo, đi dọc Xích đạo rồi quay về Bắc Cực. Khi trở lại, vector bị xoay đi một góc $$\alpha$$ tỷ lệ với diện tích miền bao quanh — minh họa trực quan cho độ cong.*
 
 ![Tiếp tuyến và Liên kết](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Tangent_bundle_manifold.svg/640px-Tangent_bundle_manifold.svg.png)
 *Hình 2: Minh họa phân thớ tiếp tuyến (Tangent Bundle). Liên kết (Connection) cung cấp quy tắc nối các không gian tiếp tuyến tại các điểm khác nhau để có thể so sánh vector.*

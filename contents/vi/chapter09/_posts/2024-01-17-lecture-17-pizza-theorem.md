@@ -81,7 +81,7 @@ Mỗi phép chiếu bản đồ phải chấp nhận đánh đổi giữa các y
    - *Ưu điểm:* Bảo toàn góc và hình dạng cục bộ (phép chiếu bảo giác — conformal), rất thuận tiện cho định hướng hàng hải.
    - *Nhược điểm:* Làm sai lệch mạnh diện tích ở các vĩ độ cao. Trên bản đồ Mercator, Greenland trông lớn ngang châu Phi, trong khi thực tế diện tích châu Phi lớn gấp khoảng 14 lần Greenland.
 2. **Phép chiếu Gall–Peters:**
-   - *Ưu điểm:* Bảo toàn tỉ lệ diện tích thực giữa các khu vực, giúp các quốc gia gần xích đạo được thể hiện đúng quy mô diện tích so với vùng vĩ độ cao.
+   - *Ưu điểm:* Bảo toàn tỷ lệ diện tích thực giữa các khu vực, giúp các quốc gia gần xích đạo được thể hiện đúng quy mô diện tích so với vùng vĩ độ cao.
    - *Nhược điểm:* Làm biến dạng hình dạng địa lý, khiến các lục địa gần xích đạo (như châu Phi) bị kéo dài theo chiều dọc.
 
 Không có phép chiếu phẳng nào tránh được hoàn toàn biến dạng; đó là hệ quả trực tiếp từ định lý của Gauss.

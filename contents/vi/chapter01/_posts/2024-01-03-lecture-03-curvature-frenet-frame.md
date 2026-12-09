@@ -13,7 +13,7 @@ Hãy tưởng tượng bạn đang ngồi trên một chiếc tàu lượn siêu
 1.  Khi tàu lao vào khúc cua gấp sang trái, cơ thể bạn bị ép mạnh sang phải. Lực ép đó đo mức độ đường ray đang **cong** ($$\kappa$$).
 2.  Khi tàu bước vào vòng xoắn vặn ốc (corkscrew) nghiêng sang một mặt phẳng khác, bạn cảm thấy chính "mặt phẳng của khúc cua" đang xoay vặn trong không gian. Cảm giác đó đo mức độ đường ray đang **xoắn** ($$\tau$$).
 
-Điều kỳ diệu bậc nhất của hình học vi phân đường cong là: **bạn không cần bất kỳ thông số thứ ba nào!** Chỉ cần ghi lại hai con số $$\kappa(s)$$ và $$\tau(s)$$ dọc theo hành trình, bạn đã nắm trọn "mã DNA" xác định duy nhất hình dáng của đường cong trong không gian $$\mathbb{R}^3$$.
+Kết quả trung tâm của hình học vi phân đường cong là: **bạn không cần bất kỳ thông số thứ ba nào!** Chỉ cần ghi lại hai con số $$\kappa(s)$$ và $$\tau(s)$$ dọc theo hành trình, bạn đã nắm trọn "mã DNA" xác định duy nhất hình dáng của đường cong trong không gian $$\mathbb{R}^3$$.
 
 **Mạch bài học:** Kiến thức cần nhớ (khung chuyển động trực chuẩn, ma trận phản đối xứng Frenet–Serret, Định lý cơ bản của đường cong) → Độ cong $$\kappa$$ → Hệ Frenet $$\{\mathbf{T}, \mathbf{N}, \mathbf{B}\}$$ → Độ xoắn $$\tau$$ và hệ phương trình Frenet–Serret → Giải thích: tự tay tính đủ bộ $$\{\mathbf{T}, \mathbf{N}, \mathbf{B}, \kappa, \tau\}$$ cho đường xoắn ốc $$(3\cos t, 3\sin t, 4t)$$ → Định lý cơ bản và Bài tập.
 

@@ -68,7 +68,7 @@ $$ \alpha: V \to \mathbb{R} $$
 
 ### 3.2. Minh họa hình học
 - **Vector:** Được hình dung như một mũi tên.
-- **Covector:** Được hình dung như một họ các **mặt phẳng song song cách đều nhau** (các tập mức — level sets).
+- **Covector:** Được hình dung như một họ các **mặt phẳng song song cách đều nhau** (các tập đồng mức — level sets).
 - **Tác động $$\alpha(\mathbf{v})$$:** Là số lượng mặt phẳng mà mũi tên $$\mathbf{v}$$ xuyên qua.
 
 ### 3.3. Cơ sở Đối ngẫu (Dual Basis)
@@ -181,5 +181,5 @@ Nắm chắc các khái niệm này là bước chuẩn bị cần thiết trư�
 ## Video tham khảo
 
 - [Vectors \| Chapter 1, Essence of linear algebra](https://www.youtube.com/watch?v=fNk_zzaMoSs) — 3Blue1Brown, tiếng Anh. Nên xem trước khi đọc mục không gian vector: trình bày trực quan về mũi tên đặt tại gốc tọa độ, phép cộng và phép nhân vô hướng, khớp với hình ảnh "nối đuôi và co giãn" trong bài.
-- [Tensors for Beginners 4: What are Covectors?](https://www.youtube.com/watch?v=LNoQ_Q5JQMY) — eigenchris, tiếng Anh. Minh họa covector dưới dạng các mặt mức mà mũi tên xuyên qua, tương ứng với phần không gian đối ngẫu, cơ sở đối ngẫu và quy tắc đổi cơ sở.
+- [Tensors for Beginners 4: What are Covectors?](https://www.youtube.com/watch?v=LNoQ_Q5JQMY) — eigenchris, tiếng Anh. Minh họa covector dưới dạng các mặt đồng mức mà mũi tên xuyên qua, tương ứng với phần không gian đối ngẫu, cơ sở đối ngẫu và quy tắc đổi cơ sở.
 - [Eigenvectors and eigenvalues \| Chapter 14, Essence of linear algebra](https://www.youtube.com/watch?v=PFDu9oVAE-g) — 3Blue1Brown, tiếng Anh. Giải thích trực giác về phương không bị xoay mà chỉ bị co giãn — hình ảnh sẽ xuất hiện lại khi xét độ cong chính dưới dạng vector riêng của toán tử hình dáng.

@@ -128,7 +128,7 @@ Tính đạo hàm riêng $$\frac{\partial F}{\partial y} = 2y$$:
 **Câu hỏi:** Khi nào phương trình $$F(x, y) = 0$$ xác định cục bộ $$y$$ như một hàm của $$x$$? (Ví dụ: $$x^2 + y^2 - 1 = 0 \Rightarrow y = \pm\sqrt{1-x^2}$$).
 **Trả lời:** Nếu tại điểm nghiệm xét đến, đạo hàm riêng theo $$y$$ khác 0 ($$\frac{\partial F}{\partial y} \neq 0$$), thì ta có thể giải được $$y$$ theo $$x$$ trong một lân cận của điểm đó.
 
-**Ý nghĩa:** Định lý này cho phép định nghĩa các mặt và đa tạp dưới dạng tập mức của phương trình ẩn (level sets). Chẳng hạn, mặt cầu là tập hợp các điểm thỏa mãn $$x^2+y^2+z^2 = R^2$$; định lý hàm ẩn đảm bảo mặt cầu có cấu trúc trơn (smooth) tại mọi điểm.
+**Ý nghĩa:** Định lý này cho phép định nghĩa các mặt và đa tạp dưới dạng tập đồng mức của phương trình ẩn (level sets). Chẳng hạn, mặt cầu là tập hợp các điểm thỏa mãn $$x^2+y^2+z^2 = R^2$$; định lý hàm ẩn đảm bảo mặt cầu có cấu trúc trơn (smooth) tại mọi điểm.
 
 ## 4. Quy tắc Chuỗi (Chain Rule)
 

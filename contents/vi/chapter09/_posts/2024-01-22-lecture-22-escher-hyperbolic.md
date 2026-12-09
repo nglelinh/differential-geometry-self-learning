@@ -45,7 +45,7 @@ Vì trực giác của chúng ta quen với không gian phẳng Euclid, Henri Po
 Trong mô hình này, ta có thể hình dung quy luật đo khoảng cách như sau:
 1. **Biên ở vô cực:** Đường tròn biên của đĩa không thuộc không gian hyperbolic mà đại diện cho vô cực.
 2. **Thước đo co lại gần biên:** Càng tiến từ tâm ra gần mép đĩa, độ dài Euclid của mỗi bước chân có cùng độ dài hyperbolic càng nhỏ đi.
-3. **Không gian vô hạn trong đĩa hữu hạn:** Vì bước chân co nhỏ dần theo tỉ lệ nghịch với khoảng cách đến biên, để đi tới mép đĩa cần vô hạn bước. Đối với sinh vật sống bên trong đĩa, thế giới này rộng vô tận dù người quan sát trong mặt phẳng Euclid thấy nó nằm gọn trong một hình tròn bán kính 1.
+3. **Không gian vô hạn trong đĩa hữu hạn:** Vì bước chân co nhỏ dần theo tỷ lệ nghịch với khoảng cách đến biên, để đi tới mép đĩa cần vô hạn bước. Đối với sinh vật sống bên trong đĩa, thế giới này rộng vô tận dù người quan sát trong mặt phẳng Euclid thấy nó nằm gọn trong một hình tròn bán kính 1.
 
 Trong ngôn ngữ hình học vi phân, quy luật đo khoảng cách này được cho bởi tensor metric Poincaré:
 

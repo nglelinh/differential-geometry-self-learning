@@ -27,7 +27,7 @@ Hiểu rõ **covector** (hay 1-dạng — 1-form) mở khóa đồng loạt năm
 Để nhìn rõ vị trí của covector trên bản đồ toán học và vật lý hiện đại, hãy nắm ba trụ cột sau:
 
 ### 1. Không gian Đối ngẫu ($$V^*$$) — Thế giới của các phép đo tuyến tính
-Mọi không gian vector $$V$$ đều có một "bản sao soi gương" gọi là **không gian đối ngẫu $$V^*$$**, gồm mọi phiếm hàm tuyến tính $$\alpha: V \to \mathbb{R}$$. Điểm tinh tế bậc nhất: ta có thể đo một vector bằng một covector ($$\alpha(\mathbf{v}) \in \mathbb{R}$$) mà **không hề cần đến tích vô hướng hay góc vuông**! Chỉ khi có thêm tensor metric $$g$$, ta mới ghép đôi tự nhiên được vector với covector (phép *nâng–hạ chỉ số* trong đại số tensor).
+Mọi không gian vector $$V$$ đều có một "bản sao soi gương" gọi là **không gian đối ngẫu $$V^*$$**, gồm mọi phiếm hàm tuyến tính $$\alpha: V \to \mathbb{R}$$. Điểm cốt lõi cần nắm: ta có thể đo một vector bằng một covector ($$\alpha(\mathbf{v}) \in \mathbb{R}$$) mà **không hề cần đến tích vô hướng hay góc vuông**! Chỉ khi có thêm tensor metric $$g$$, ta mới ghép đôi tự nhiên được vector với covector (phép *nâng–hạ chỉ số* trong đại số tensor).
 
 ### 2. Phân thớ Đối tiếp tuyến ($$T^*M$$) — Không gian pha của Cơ học Hamilton
 Khi gắn không gian đối ngẫu $$T_p^*M$$ lên từng điểm $$p$$ của một đa tạp $$M$$, ta thu được **phân thớ đối tiếp tuyến $$T^*M$$**. Trong vật lý cổ điển, nếu đa tạp $$M$$ là không gian vị trí $$q^i$$ của một hệ cơ học, thì vận tốc $$\dot{q}^i$$ sống trong $$TM$$, còn **động lượng tổng quát $$p_i = \partial L / \partial \dot{q}^i$$** sống chính xác trong $$T^*M$$! Chính vì thế động lượng là một *covector*, còn vận tốc là một *vector*.
@@ -58,13 +58,13 @@ Nói cách khác, covector nhận vào một vector và trả về một số th
 
 Đây là cách hình dung trực quan về mặt hình học:
 - **Vector** $$\mathbf{v}$$: Một mũi tên xuất phát từ gốc tọa độ.
-- **Covector** $$\alpha$$: Một họ gồm **vô số mặt phẳng song song cách đều nhau**, mỗi mặt phẳng tương ứng với một giá trị thực (tập mức).
+- **Covector** $$\alpha$$: Một họ gồm **vô số mặt phẳng song song cách đều nhau**, mỗi mặt phẳng tương ứng với một giá trị thực (tập đồng mức).
 - **Tác động** $$\alpha(\mathbf{v})$$: **Số lượng mặt phẳng** mà mũi tên $$\mathbf{v}$$ xuyên qua.
 
 Ví dụ trong $$\mathbb{R}^2$$:
 - Covector $$dx$$ ứng với họ các đường thẳng đứng song song với trục $$y$$ (vuông góc với trục $$x$$).
 - Covector $$dy$$ ứng với họ các đường thẳng nằm ngang song song với trục $$x$$ (vuông góc với trục $$y$$).
-- Vector $$\mathbf{v} = (3, 0)$$ xuyên qua 3 đường mức của $$dx$$ và 0 đường mức của $$dy$$.
+- Vector $$\mathbf{v} = (3, 0)$$ xuyên qua 3 đường đồng mức của $$dx$$ và 0 đường đồng mức của $$dy$$.
 
 **Khoảng cách giữa các mặt phẳng** phản ánh độ lớn của covector: các mặt phẳng càng dày đặc thì giá trị covector đo được trên cùng một vector càng lớn. Trong không gian có trang bị metric, độ dài của covector $$\alpha$$ được xác định bởi $$\|\alpha\| = \sqrt{g^{-1}(\alpha, \alpha)}$$.
 
@@ -82,7 +82,7 @@ $$ df(\mathbf{v}) = \nabla f \cdot \mathbf{v} = \text{Đạo hàm có hướng c
 - Tại điểm $$(1, 1)$$, ta có $$df = 2 \, dx + 2 \, dy$$.
 - Nếu đi theo hướng $$\mathbf{v} = (1, 0)$$, thì $$df(\mathbf{v}) = 2$$ (hàm số tăng với tốc độ 2).
 
-**Đường mức (Level sets):** Các mặt phẳng song song biểu diễn covector $$df$$ tại một điểm chính là xấp xỉ tuyến tính của các đường mức (mặt mức) của hàm $$f$$ quanh điểm đó.
+**Đường đồng mức (Level sets):** Các mặt phẳng song song biểu diễn covector $$df$$ tại một điểm chính là xấp xỉ tuyến tính của các đường đồng mức (mặt đồng mức) của hàm $$f$$ quanh điểm đó.
 
 ## 3. Không gian Đối ngẫu $$V^*$$
 
@@ -154,8 +154,8 @@ $$ \nabla f = g^{ij} \frac{\partial f}{\partial x^j} \mathbf{e}_i $$
 $$ \nabla f = \left(\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}, \frac{\partial f}{\partial z}\right) $$
 
 **Sự khác biệt:**
-- $$df$$ là covector (1-dạng, biểu diễn hình học bằng họ các mặt mức song song).
-- $$\nabla f$$ là vector (mũi tên vuông góc với các mặt mức).
+- $$df$$ là covector (1-dạng, biểu diễn hình học bằng họ các mặt đồng mức song song).
+- $$\nabla f$$ là vector (mũi tên vuông góc với các mặt đồng mức).
 
 Trong không gian cong hoặc trong hệ tọa độ cong, hai đối tượng này không có cùng biểu thức tọa độ; chính metric $$g$$ quyết định phép chuyển đổi giữa chúng.
 

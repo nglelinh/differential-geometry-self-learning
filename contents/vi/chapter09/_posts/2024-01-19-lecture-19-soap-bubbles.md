@@ -38,7 +38,7 @@ Bài toán Plateau mở ra cả một nhánh giải tích hình học thế kỷ
 
 ## 2. Nguyên lý cực tiểu năng lượng
 
-Các hệ vật lý ở trạng thái cân bằng bền có xu hướng đạt mức thế năng thấp nhất: hòn đá lăn xuống đáy thung lũng, lò xo co về chiều dài tự nhiên, còn màng xà phòng co lại để giảm diện tích bề mặt. Nguyên nhân là lực căng bề mặt (surface tension): các phân tử chất lỏng trên bề mặt bị hút vào phía trong, khiến năng lượng bề mặt tỉ lệ thuận với diện tích màng. Để cực tiểu hóa năng lượng này, màng xà phòng tự điều chỉnh để đạt diện tích nhỏ nhất có thể dưới các ràng buộc cho trước.
+Các hệ vật lý ở trạng thái cân bằng bền có xu hướng đạt mức thế năng thấp nhất: hòn đá lăn xuống đáy thung lũng, lò xo co về chiều dài tự nhiên, còn màng xà phòng co lại để giảm diện tích bề mặt. Nguyên nhân là lực căng bề mặt (surface tension): các phân tử chất lỏng trên bề mặt bị hút vào phía trong, khiến năng lượng bề mặt tỷ lệ thuận với diện tích màng. Để cực tiểu hóa năng lượng này, màng xà phòng tự điều chỉnh để đạt diện tích nhỏ nhất có thể dưới các ràng buộc cho trước.
 
 ### Bài toán 1: Bong bóng kín
 Khi một lượng khí cố định bị bao bọc bên trong bong bóng xà phòng, hình khối nào chứa được thể tích khí đó với diện tích bề mặt nhỏ nhất? Toán học chứng minh (bất đẳng thức đẳng chu) rằng nghiệm duy nhất là **hình cầu**: không có khối nào (lập phương, hình chóp, hình trụ...) có tỉ số diện tích trên thể tích nhỏ hơn hình cầu.
@@ -50,7 +50,7 @@ Nếu uốn một sợi dây kim loại thành một vòng kín không phẳng (
 
 Quan sát kỹ màng xà phòng trên một khung dây không phẳng, ta thấy bề mặt không phẳng mà luôn uốn lượn theo kiểu yên ngựa: tại mỗi điểm, theo một phương chính bề mặt cong lên ($$k_1 > 0$$), còn theo phương vuông góc bề mặt cong xuống ($$k_2 < 0$$).
 
-Theo phương trình Young–Laplace trong vật lý, hiệu áp suất $$\Delta P$$ giữa hai phía của một mặt phân cách tỉ lệ với **độ cong trung bình** $$H$$:
+Theo phương trình Young–Laplace trong vật lý, hiệu áp suất $$\Delta P$$ giữa hai phía của một mặt phân cách tỷ lệ với **độ cong trung bình** $$H$$:
 
 $$ \Delta P = 2\gamma H = 2\gamma \left( \frac{k_1 + k_2}{2} \right) $$
 
@@ -115,7 +115,7 @@ Phương trình bề mặt cực tiểu dạng đồ thị $$z = u(x, y)$$ là m
 
 Bề mặt cực tiểu không chỉ giúp giảm lượng vật liệu bao phủ nhờ diện tích nhỏ, mà cấu trúc cong hai chiều ngược dấu (dạng yên ngựa) còn giúp kết cấu màng căng ổn định hơn, phân bố đều tải trọng gió và tuyết lên hệ khung đỡ.
 
-Kiến trúc sư người Đức **Frei Otto** (giải Pritzker năm 2015) là người tiên phong ứng dụng nguyên lý này vào kiến trúc. Khi thiết kế mái che cho **Sân vận động Olympic Munich 1972**, trong bối cảnh năng lực tính toán của máy tính thời đó còn hạn chế, ông đã dựng các mô hình khung dây tỉ lệ nhỏ, nhúng vào dung dịch xà phòng, chụp ảnh và đo đạc trực tiếp hình dạng màng xà phòng tạo thành để lập bản vẽ thiết kế. Kết quả là hệ mái kết cấu màng căng (tensile structure) nhẹ, bền và vẫn hoạt động tốt sau nhiều thập kỷ.
+Kiến trúc sư người Đức **Frei Otto** (giải Pritzker năm 2015) là người tiên phong ứng dụng nguyên lý này vào kiến trúc. Khi thiết kế mái che cho **Sân vận động Olympic Munich 1972**, trong bối cảnh năng lực tính toán của máy tính thời đó còn hạn chế, ông đã dựng các mô hình khung dây tỷ lệ nhỏ, nhúng vào dung dịch xà phòng, chụp ảnh và đo đạc trực tiếp hình dạng màng xà phòng tạo thành để lập bản vẽ thiết kế. Kết quả là hệ mái kết cấu màng căng (tensile structure) nhẹ, bền và vẫn hoạt động tốt sau nhiều thập kỷ.
 
 Ngày nay, phần mềm mô phỏng số đã thay thế mô hình xà phòng vật lý trong quá trình thiết kế, nhưng điều kiện hình học $$H = 0$$ vẫn là cơ sở cho nhiều công trình mái vòm màng căng hiện đại như Sân bay Quốc tế Denver.
 

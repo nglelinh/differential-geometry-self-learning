@@ -17,7 +17,7 @@ Vào năm 1827, sau nhiều năm vất vả đi đo đạc trắc địa khắp 
 
 ### 1. Ánh xạ Gauss (Gauss Map)
 - **Là gì:** Ánh xạ $$\mathcal{N}: S \to S^2$$ đưa mỗi điểm $$p$$ trên bề mặt định hướng tới đầu mút của vector pháp tuyến đơn vị $$\mathbf{n}(p)$$ đặt tại gốc tọa độ trên mặt cầu đơn vị $$S^2$$.
-- **Nghiên cứu gì:** Biến bài toán "vector pháp tuyến quay nhanh đến mức nào?" thành bài toán đo **tỉ lệ co giãn diện tích** của một ánh xạ giữa hai mặt 2 chiều. Định thức Jacobian $$\det(d\mathcal{N}_p)$$ chính là độ cong Gauss $$K(p)$$.
+- **Nghiên cứu gì:** Biến bài toán "vector pháp tuyến quay nhanh đến mức nào?" thành bài toán đo **tỷ lệ co giãn diện tích** của một ánh xạ giữa hai mặt 2 chiều. Định thức Jacobian $$\det(d\mathcal{N}_p)$$ chính là độ cong Gauss $$K(p)$$.
 
 ### 2. Phép đẳng cự (Isometry) và Biến dạng uốn cong (Bending)
 - **Là gì:** Một vi đồng phôi $$\varphi: S_1 \to S_2$$ bảo toàn độ dài mọi đường cong trên bề mặt — tương đương với việc hai bề mặt có cùng dạng cơ bản thứ nhất $$I$$ tại các điểm tương ứng.
@@ -37,7 +37,7 @@ Nội dung cốt lõi của định lý khẳng định rằng độ cong Gauss 
 > **Góc nhìn của con kiến trên bề mặt quả bóng:**
 > Một con kiến sống trên bề mặt quả bóng là sinh vật 2 chiều: nó không quan sát được chiều thứ ba và không nhìn thấy quả bóng từ bên ngoài. Tuy nhiên, Theorema Egregium khẳng định rằng con kiến **vẫn có thể tính chính xác độ cong Gauss của quả bóng** chỉ bằng cách đo độ dài và góc của các hình vẽ ngay trên bề mặt.
 
-Điều này cho thấy độ cong Gauss là một thuộc tính nội tại của bản thân bề mặt, chứ không phụ thuộc vào cách quan sát từ không gian ngoài. Để tiếp cận định lý, trước hết ta khảo sát *ánh xạ Gauss* — ánh xạ gán mỗi điểm trên bề mặt với vector pháp tuyến đơn vị tại điểm đó (xem như một điểm trên mặt cầu đơn vị). Độ cong Gauss chính là tỉ lệ biến đổi diện tích có dấu của ánh xạ này.
+Điều này cho thấy độ cong Gauss là một thuộc tính nội tại của bản thân bề mặt, chứ không phụ thuộc vào cách quan sát từ không gian ngoài. Để tiếp cận định lý, trước hết ta khảo sát *ánh xạ Gauss* — ánh xạ gán mỗi điểm trên bề mặt với vector pháp tuyến đơn vị tại điểm đó (xem như một điểm trên mặt cầu đơn vị). Độ cong Gauss chính là tỷ lệ biến đổi diện tích có dấu của ánh xạ này.
 
 ## 2. Giải thích Trực quan
 

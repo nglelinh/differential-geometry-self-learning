@@ -11,7 +11,7 @@ owner: "Hình học Vi phân"
 
 Hãy nhìn quanh căn phòng của bạn: chiếc lò xo nhỏ trong cây bút bi, đường ren trên thân ốc vít, cầu thang xoắn ốc, cho đến phân tử DNA lưu giữ toàn bộ mã di truyền bên trong mỗi tế bào sống. Tất cả đều hội tụ về đúng một đường cong kinh điển của không gian ba chiều: **đường xoắn ốc (helix)**. Đó không phải sự trùng hợp thẩm mỹ — trong Bài 3 ta đã biết $$\kappa$$ và $$\tau$$ xác định hình dáng đường cong, và đường xoắn ốc tròn chính là đường cong **duy nhất** mà cả độ cong lẫn độ xoắn đều là hằng số khác không, giúp ứng suất cơ học phân bố đều tuyệt đối tại mọi điểm!
 
-Nhưng bài học này còn mở ra một cánh cửa kỳ diệu hơn nhiều: **Hình học Vi phân Toàn cục (Global Differential Geometry)**. Khi ta cộng dồn (lấy tích phân) một đại lượng cục bộ như độ cong $$\kappa(s)$$ dọc theo cả một vòng dây khép kín, nó bỗng "nhìn thấy" tính chất tô-pô của sợi dây — thậm chí có thể phát hiện sợi dây có đang bị **thắt nút** hay không!
+Nhưng bài học này còn dẫn tới một kết quả quan trọng hơn: **Hình học Vi phân Toàn cục (Global Differential Geometry)**. Khi ta cộng dồn (lấy tích phân) một đại lượng cục bộ như độ cong $$\kappa(s)$$ dọc theo cả một vòng dây khép kín, nó bỗng "nhìn thấy" tính chất tô-pô của sợi dây — thậm chí có thể phát hiện sợi dây có đang bị **thắt nút** hay không!
 
 **Mạch bài học:** Kiến thức cần nhớ (hình học địa phương vs. toàn cục, lý thuyết nút thắt, đường cong giao tuyến) → Đường xoắn ốc tròn → Định lý Fenchel ($$\ge 2\pi$$) và Định lý Fáry–Milnor ($$> 4\pi$$ cho nút thắt) → Đường cong Viviani → Giải thích: tự tay tính tích phân tổng độ cong và kiểm chứng đường cong Viviani nằm trên cả mặt cầu lẫn mặt trụ → Bài tập.
 

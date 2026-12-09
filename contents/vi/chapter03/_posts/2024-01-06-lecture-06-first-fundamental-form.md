@@ -9,7 +9,7 @@ owner: "Hình học Vi phân"
 
 ## 1. Lời mở đầu: Vì sao đảo Greenland trông to ngang châu Phi trên bản đồ?
 
-Mở bất kỳ bản đồ thế giới Mercator nào, bạn sẽ thấy đảo Greenland trông đồ sộ chẳng kém gì cả lục địa châu Phi — dù ngoài thực tế châu Phi rộng gấp **14 lần** Greenland! Chuyện đó xảy ra vì phép chiếu từ mặt cầu lên trang giấy phẳng làm **tỉ lệ co giãn thay đổi theo từng vị trí**: $$1\,\text{cm}$$ trên bản đồ ở xích đạo dài hơn gấp nhiều lần $$1\,\text{cm}$$ trên bản đồ ở gần cực Bắc.
+Mở bất kỳ bản đồ thế giới Mercator nào, bạn sẽ thấy đảo Greenland trông đồ sộ chẳng kém gì cả lục địa châu Phi — dù ngoài thực tế châu Phi rộng gấp **14 lần** Greenland! Chuyện đó xảy ra vì phép chiếu từ mặt cầu lên trang giấy phẳng làm **tỷ lệ co giãn thay đổi theo từng vị trí**: $$1\,\text{cm}$$ trên bản đồ ở xích đạo dài hơn gấp nhiều lần $$1\,\text{cm}$$ trên bản đồ ở gần cực Bắc.
 
 Câu hỏi cốt lõi của người vẽ bản đồ — và của con kiến sống trên bề mặt cong — là: **khi ta nhích một bước nhỏ $$(du, dv)$$ trên bản đồ phẳng, quãng đường thực tế $$ds$$ ngoài bề mặt dài bao nhiêu?** Công cụ toán học trả lời trọn vẹn câu hỏi đó, đồng thời đo luôn cả **góc** và **diện tích**, chính là **Dạng Cơ bản Thứ nhất (First Fundamental Form)** — hay trong ngôn ngữ hiện đại là **tensor metric $$g_{ij}$$**.
 
@@ -72,7 +72,7 @@ Do đó, metric có dạng $$ds^2 = dr^2 + r^2 d\theta^2$$.
 
 **Ý nghĩa:**
 - Khi di chuyển dọc theo phương bán kính ($$dr$$), khoảng cách thực tế đúng bằng $$1 \cdot dr$$.
-- Khi di chuyển dọc theo đường tròn ($$d\theta$$), khoảng cách thực tế tỉ lệ thuận với bán kính $$r$$ (bằng $$r\,d\theta$$): ở càng xa tâm, cùng một góc quay $$d\theta$$ tương ứng với cung đường càng dài. Đó cũng là lý do trên đường chạy điền kinh hình vòng, các làn chạy phía ngoài phải đặt vạch xuất phát nhô lên trước so với làn trong.
+- Khi di chuyển dọc theo đường tròn ($$d\theta$$), khoảng cách thực tế tỷ lệ thuận với bán kính $$r$$ (bằng $$r\,d\theta$$): ở càng xa tâm, cùng một góc quay $$d\theta$$ tương ứng với cung đường càng dài. Đó cũng là lý do trên đường chạy điền kinh hình vòng, các làn chạy phía ngoài phải đặt vạch xuất phát nhô lên trước so với làn trong.
 
 ---
 
@@ -102,7 +102,7 @@ Hãy tính tay trọn vẹn Dạng Cơ bản Thứ nhất của **mặt cầu b�
    A = \int_0^{2\pi} \int_0^{\pi} R^2\sin\varphi\,d\varphi\,d\theta = 2\pi R^2 \bigl[-\cos\varphi\bigr]_0^{\pi} = 2\pi R^2(1 - (-1)) = \mathbf{4\pi R^2}!
    $$
 4. **Bước 4 — Đọc ra bí mật của Greenland:**
-   Tại xích đạo ($$\varphi = 90^\circ, \sin\varphi = 1$$), một ô $$1^\circ \times 1^\circ$$ có diện tích tỉ lệ với $$1$$. Tại vĩ độ $$70^\circ\text{B}$$ của Greenland ($$\varphi = 20^\circ, \sin 20^\circ \approx 0.34$$), cùng ô $$1^\circ \times 1^\circ$$ chỉ rộng bằng khoảng $$1/3$$ theo chiều đông–tây — đó chính là lý do bản đồ phẳng kéo ngang Greenland phồng to một cách giả tạo!
+   Tại xích đạo ($$\varphi = 90^\circ, \sin\varphi = 1$$), một ô $$1^\circ \times 1^\circ$$ có diện tích tỷ lệ với $$1$$. Tại vĩ độ $$70^\circ\text{B}$$ của Greenland ($$\varphi = 20^\circ, \sin 20^\circ \approx 0.34$$), cùng ô $$1^\circ \times 1^\circ$$ chỉ rộng bằng khoảng $$1/3$$ theo chiều đông–tây — đó chính là lý do bản đồ phẳng kéo ngang Greenland phồng to một cách giả tạo!
 
 ---
 

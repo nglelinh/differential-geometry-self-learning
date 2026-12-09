@@ -25,7 +25,7 @@ Với sinh viên đại học đã quen định nghĩa giới hạn $$\epsilon -
 Trong giải tích, ta nói hai điểm "gần nhau" bằng khoảng cách $$\vert x - y\vert < \delta$$. Tô-pô trừu tượng hóa khái niệm "gần" bằng **họ các tập mở**, cho phép định nghĩa ánh xạ liên tục (*nghịch ảnh tập mở là tập mở*) trên những không gian không hề có khoảng cách sẵn, hoặc trước khi ta chọn một metric Riemann cụ thể.
 
 ### 2. Bất biến Tô-pô (Compắc, Liên thông, Giống $$g$$)
-Hai không gian đồng phôi phải có cùng các tính chất tô-pô toàn cục: tính **compắc** (đảm bảo bài toán tìm đường trắc địa ngắn nhất có nghiệm đạt cực tiểu), tính **liên thông**, và số lỗ hổng (mặt cầu $$S^2$$ có 0 lỗ, mặt xuyến $$T^2$$ có 1 lỗ). Đặc biệt, Định lý Gauss–Bonnet về sau sẽ chứng minh một cầu nối kỳ diệu: tích phân độ cong *hình học* trên cả mặt đóng phụ thuộc hoàn toàn vào số lỗ *tô-pô*!
+Hai không gian đồng phôi phải có cùng các tính chất tô-pô toàn cục: tính **compắc** (đảm bảo bài toán tìm đường trắc địa ngắn nhất có nghiệm đạt cực tiểu), tính **liên thông**, và số lỗ hổng (mặt cầu $$S^2$$ có 0 lỗ, mặt xuyến $$T^2$$ có 1 lỗ). Đặc biệt, Định lý Gauss–Bonnet về sau sẽ thiết lập một liên hệ sâu sắc: tích phân độ cong *hình học* trên cả mặt đóng phụ thuộc hoàn toàn vào số lỗ *tô-pô*!
 
 ### 3. Đa tạp (Manifold), Bản đồ (Chart) và Tập đồ (Atlas)
 Một đa tạp $$n$$-chiều là không gian cục bộ giống $$\mathbb{R}^n$$ nhưng toàn cục có thể cong và khép kín. Giống như một cuốn tập bản đồ địa lý gồm nhiều trang phẳng chồng lấn lên nhau để phủ kín Trái Đất, một **tập đồ trơn** cho phép ta thực hiện phép tính vi phân trên không gian cong bằng cách chuyển qua lại giữa các trang bản đồ qua **ánh xạ chuyển trơn**.

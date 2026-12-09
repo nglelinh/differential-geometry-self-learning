@@ -98,7 +98,7 @@ Chỉ cần thêm một cạnh tắt nối $$a_2$$ với $$b_2$$ (đúng thao t�
 ## Minh họa hình học
 
 ![Vận chuyển song song trên mặt cầu — độ cong nội tại.](https://upload.wikimedia.org/wikipedia/commons/7/7d/Parallel_Transport.svg)
-*Hình 2. Vận chuyển song song một vector dọc theo chu trình kín trên mặt cầu: khi quay về điểm xuất phát, vector bị quay đi một góc tỉ lệ với diện tích bao quanh và độ cong. Tác giả: Fred the Oyster, Wikimedia Commons.*
+*Hình 2. Vận chuyển song song một vector dọc theo chu trình kín trên mặt cầu: khi quay về điểm xuất phát, vector bị quay đi một góc tỷ lệ với diện tích bao quanh và độ cong. Tác giả: Fred the Oyster, Wikimedia Commons.*
 
 ## 🧠 Tài liệu nền tảng và các bài báo gần đây
 
