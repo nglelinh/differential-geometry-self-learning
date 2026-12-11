@@ -77,6 +77,10 @@ $$ \mathbf{N} = \mathbf{r}_u \times \mathbf{r}_v \neq \mathbf{0} $$
 > Điều kiện $$\mathbf{r}_u \times \mathbf{r}_v \neq \mathbf{0}$$ đảm bảo rằng tại mỗi điểm, bề mặt có một mặt phẳng tiếp xúc và một phương pháp tuyến xác định duy nhất.
 > Hãy hình dung một tờ giấy bị gấp nếp: dọc theo nếp gấp, không có một phương vuông góc duy nhất với tờ giấy. Những vị trí như vậy gọi là điểm kỳ dị (singular point). Hình học vi phân tập trung nghiên cứu các bề mặt chính quy, không có nếp gấp như vậy.
 
+### Video ngắn: Bề mặt, Bản đồ Tham số & Pháp tuyến
+
+{% include reel.html src="dg-0202-surfaces-tangent-normal.mp4" caption="Tham số hóa bề mặt, điều kiện chính quy, mặt phẳng tiếp tuyến, vector pháp tuyến và dải Möbius không định hướng." %}
+
 ## 4. Mặt phẳng Tiếp tuyến và Vector Pháp tuyến
 
 Tại mỗi điểm $$P$$ trên bề mặt chính quy, hai vector độc lập tuyến tính $$\mathbf{r}_u$$ và $$\mathbf{r}_v$$ sinh ra một mặt phẳng gọi là **mặt phẳng tiếp tuyến (tangent plane)**, ký hiệu $$T_P S$$:

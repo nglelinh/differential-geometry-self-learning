@@ -14,6 +14,9 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | scene file | class | slug | bài |
 |---|---|---|---|
 | `covariant_derivative_polar.py` | `Part1` … `Part8` (ghép bằng `make_covariant_derivative_polar.sh`) | `covariant-derivative-polar` | 12 (chương 6) |
+| `dg_0201_space_curves_helix_knots.py` | `SpaceCurvesHelixKnots` | `dg-0201-space-curves-helix-knots` | Đường cong trong không gian (chương 2) |
+| `dg_0202_surfaces_tangent_normal.py` | `SurfacesTangentNormal` | `dg-0202-surfaces-tangent-normal` | Bề mặt & bản đồ (chương 2) |
+| `dg_0203_implicit_surfaces_gaussian_splatting.py` | `ImplicitSurfacesGaussianSplatting` | `dg-0203-implicit-surfaces-gaussian-splatting` | Bề mặt ẩn & Gaussian Splatting (chương 2) |
 
 Dựng: mỗi phần một `--media_dir` riêng để các lần dựng song song không đụng nhau, ví dụ
 `manim -qh --frame_rate 30 --disable_caching --media_dir ~/tmp/dg13/hq_p1 covariant_derivative_polar.py Part1`,

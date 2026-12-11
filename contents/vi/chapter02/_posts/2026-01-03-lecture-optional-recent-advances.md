@@ -44,6 +44,10 @@ Trong khi đó, Gaussian splatting có thể hình dung như việc phủ bề m
 ![Mặt xuyến — bề mặt chính quy kinh điển.](https://upload.wikimedia.org/wikipedia/commons/1/17/Torus.png)
 *Hình 1. Mặt xuyến nhúng trong $$\mathbb{R}^3$$: mọi điểm đều có mặt phẳng tiếp tuyến và vector pháp tuyến xác định, đúng theo định nghĩa bề mặt chính quy. Nguồn: Wikimedia Commons, giấy phép mở.*
 
+### Video ngắn: Bề mặt Ẩn SDF, NeuS & 3D Gaussian Splatting
+
+{% include reel.html src="dg-0203-implicit-surfaces-gaussian-splatting.mp4" caption="Hàm khoảng cách có dấu SDF, phương trình Eikonal, NeuS và elipxôit dẹt trong 3D Gaussian Splatting." %}
+
 ## Định nghĩa hình thức và ký hiệu
 
 <div class="textbook-definition" markdown="1">

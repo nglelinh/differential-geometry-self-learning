@@ -57,6 +57,10 @@ Tính trực tiếp các đại lượng đặc trưng của đường xoắn �
 
 Nhờ tính đồng nhất dọc theo toàn bộ chiều dài (mọi đoạn đều có cùng độ cong và độ xoắn), lò xo phân bố ứng suất cơ học đều đặn và cấu trúc DNA duy trì được hình học ổn định.
 
+### Video ngắn: Đường cong trong Không gian, Fenchel & Fáry–Milnor
+
+{% include reel.html src="dg-0201-space-curves-helix-knots.mp4" caption="Đường xoắn ốc Helix, định lý Fenchel (tổng độ cong >= 2π), định lý nút thắt Fáry–Milnor (> 4π) và đường cong Viviani." %}
+
 ## 3. Định lý Fenchel: Tổng độ cong của đường cong đóng
 
 Bây giờ, thay vì xét đường xoắn ốc kéo dài vô hạn, hãy xét một đường cong đóng đơn trong không gian (như một vòng dây khép kín). Một câu hỏi tự nhiên đặt ra: *Để đi trọn một vòng và quay về hướng ban đầu, vector tiếp tuyến phải quay tổng cộng một góc tối thiểu bao nhiêu?*
