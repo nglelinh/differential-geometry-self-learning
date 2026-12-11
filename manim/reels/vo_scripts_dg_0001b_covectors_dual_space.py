@@ -1,0 +1,16 @@
+SEGMENTS = [
+    (0.4, "Tại sao trong vật lý và hình học vi phân, gradient thực chất lại không phải là một vector mũi tên thông thường? Câu trả lời nằm ở khái niệm covector."),
+    (16.0, "Hãy hình dung covector như một thước đo gồm các vạch đồng mức song song."),
+    (23.0, "Khi một vector mũi tên xuyên qua chồng vạch này, covector đếm đúng số vạch bị cắt qua và trả về một con số."),
+    (35.0, "Càng nhiều vạch bị xuyên qua, giá trị đo được càng lớn."),
+    (43.0, "Nhờ cơ sở đối ngẫu, mỗi covector cơ sở chỉ trích xuất đúng một tọa độ của vector theo quy tắc Kronecker delta."),
+    (56.0, "Điều kỳ diệu hiện ra khi ta đổi đơn vị đo, chẳng hạn từ mét sang xen-ti-mét."),
+    (66.0, "Thước cơ sở ngắn đi bao nhiêu lần thì số đo tọa độ vector tăng lên bấy nhiêu lần — đó là tính phản biến."),
+    (78.0, "Ngược lại, các vạch đồng mức của covector biến đổi cùng chiều với thước cơ sở — đó là tính hiệp biến."),
+    (90.0, "Hai sự thay đổi ngược chiều nhau này triệt tiêu hoàn toàn, giữ cho kết quả đo là một đại lượng bất biến tuyệt đối."),
+    (104.0, "Từ đây ta thấy sự khác biệt cốt lõi giữa vi phân df và gradient."),
+    (114.0, "Vi phân df chính là chồng đường đồng mức tự nhiên, hoàn toàn không cần thước đo metric."),
+    (125.0, "Còn muốn biến df thành mũi tên gradient vuông góc, ta bắt buộc phải dùng metric g để quy đổi."),
+    (138.0, "Nếu metric bị kéo méo theo một phương, hướng của mũi tên gradient cũng bị bẻ lệch theo."),
+    (150.0, "Vì vậy, vận tốc sống trong không gian tiếp tuyến, còn vi phân df và động lượng luôn sống trong không gian đối tiếp tuyến!"),
+]

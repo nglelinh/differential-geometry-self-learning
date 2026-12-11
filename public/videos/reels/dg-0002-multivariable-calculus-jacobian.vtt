@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:15.502
+Trong hình học vi phân, các mặt cong liên tục chuyển đổi giữa nhiều hệ tọa độ khác nhau. Làm thế nào ta biết phép chuyển tọa độ đó có mượt và hợp lệ hay không?
+
+2
+00:00:15.852 --> 00:00:31.848
+Câu trả lời nằm ở giải tích đa biến: đạo hàm của một ánh xạ trơn tại một điểm chính là xấp xỉ tuyến tính tốt nhất của nó, biểu diễn qua ma trận Jacobian.
+
+3
+00:00:32.198 --> 00:00:41.884
+Khi ta phóng to lưới tọa độ cong xung quanh điểm p, mọi đường cong đều duỗi thẳng thành một lưới phẳng đều đặn.
+
+4
+00:00:44.000 --> 00:00:55.301
+Định thức của ma trận Jacobian đo đúng hệ số phồng lên hay co lại của diện tích hoặc thể tích qua ánh xạ.
+
+5
+00:00:58.000 --> 00:01:09.631
+Ví dụ trong tọa độ cực, hệ số Jacobian chính bằng bán kính r: càng ra xa tâm, ô lưới càng giãn rộng.
+
+6
+00:01:13.000 --> 00:01:20.732
+Từ ma trận Jacobian, hai định lý trụ cột của giải tích hiện đại ra đời.
+
+7
+00:01:23.000 --> 00:01:38.946
+Định lý Hàm Ngược khẳng định: hễ định thức Jacobian khác không, ánh xạ sẽ khả nghịch trơn một-một trong một lân cận nhỏ — ta có thể đổi hệ tọa độ qua lại thoải mái.
+
+8
+00:01:42.000 --> 00:01:49.641
+Ngược lại, nếu định thức bằng không, không gian bị gập dính lại và không thể đảo ngược.
+
+9
+00:01:55.000 --> 00:02:10.760
+Định lý Hàm Ẩn lại cho phép giải phương trình F(x, y) bằng 0 để viết thành đồ thị y bằng g(x) ở mọi nơi mà đạo hàm riêng theo y khác không.
+
+10
+00:02:15.000 --> 00:02:22.452
+Chỉ tại những điểm tiếp tuyến thẳng đứng, phương trình mới không tách thành hàm một biến được.
+
+11
+00:02:30.000 --> 00:02:45.556
+Cuối cùng, Quy tắc Chuỗi biến phép hợp hai ánh xạ phi tuyến thành phép nhân hai ma trận Jacobian — nền tảng để chuyển đổi trường vector và covector giữa các bản đồ tọa độ!

@@ -14,6 +14,11 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | scene file | class | slug | bài |
 |---|---|---|---|
 | `covariant_derivative_polar.py` | `Part1` … `Part8` (ghép bằng `make_covariant_derivative_polar.sh`) | `covariant-derivative-polar` | 12 (chương 6) |
+| `dg_0001_linear_algebra_flat_space.py` | `LinearAlgebraFlatSpace` | `dg-0001-linear-algebra-flat-space` | 0.1 (chương 0) |
+| `dg_0001b_covectors_dual_space.py` | `CovectorsDualSpace` | `dg-0001b-covectors-dual-space` | 0.1b (chương 0) |
+| `dg_0002_multivariable_calculus_jacobian.py` | `MultivariableCalculusJacobian` | `dg-0002-multivariable-calculus-jacobian` | 0.2 (chương 0) |
+| `dg_0003_topology_manifolds.py` | `TopologyManifolds` | `dg-0003-topology-manifolds` | 0.3 (chương 0) |
+| `dg_0004_ode_flows_manifolds.py` | `OdeFlowsManifolds` | `dg-0004-ode-flows-manifolds` | 0.4 (chương 0) |
 
 Dựng: mỗi phần một `--media_dir` riêng để các lần dựng song song không đụng nhau, ví dụ
 `manim -qh --frame_rate 30 --disable_caching --media_dir ~/tmp/dg13/hq_p1 covariant_derivative_polar.py Part1`,
