@@ -14,6 +14,9 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | scene file | class | slug | bài |
 |---|---|---|---|
 | `covariant_derivative_polar.py` | `Part1` … `Part8` (ghép bằng `make_covariant_derivative_polar.sh`) | `covariant-derivative-polar` | 12 (chương 6) |
+| `dg_0301_first_fundamental_form.py` | `FirstFundamentalForm` | `dg-0301-first-fundamental-form` | 6 (chương 3) |
+| `dg_0302_second_fundamental_form.py` | `SecondFundamentalForm` | `dg-0302-second-fundamental-form` | 7 (chương 3) |
+| `dg_0303_discrete_curvature_jacobian.py` | `DiscreteCurvatureJacobian` | `dg-0303-discrete-curvature-jacobian` | tùy chọn (chương 3) |
 
 Dựng: mỗi phần một `--media_dir` riêng để các lần dựng song song không đụng nhau, ví dụ
 `manim -qh --frame_rate 30 --disable_caching --media_dir ~/tmp/dg13/hq_p1 covariant_derivative_polar.py Part1`,

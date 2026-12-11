@@ -48,6 +48,10 @@ $$ S(\mathbf{v}) = -\nabla_{\mathbf{v}} \mathbf{n} $$
 
 Vì $$\|\mathbf{n}\|^2 = 1$$ không đổi, đạo hàm theo hướng $$\mathbf{v}$$ cho $$\langle \nabla_{\mathbf{v}}\mathbf{n}, \mathbf{n} \rangle = 0$$, nghĩa là $$S(\mathbf{v})$$ luôn nằm gọn trong mặt phẳng tiếp tuyến $$T_pS$$.
 
+### Video ngắn: Dạng Cơ bản Thứ hai & Độ cong
+
+{% include reel.html src="dg-0302-second-fundamental-form.mp4" caption="Trực quan hóa toán tử hình dáng S, Dạng Cơ bản Thứ hai II, hai độ cong chính, định lý bánh pizza và phân loại 4 kiểu điểm bề mặt." %}
+
 ## 3. Dạng Cơ bản Thứ hai: $$II$$
 
 Dạng cơ bản thứ hai biểu diễn thông tin của toán tử hình dáng dưới dạng một dạng toàn phương vô hướng trên mặt phẳng tiếp tuyến:
