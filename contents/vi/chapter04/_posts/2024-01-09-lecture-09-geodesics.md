@@ -27,6 +27,12 @@ Cả hai hiện tượng ấy đều dẫn về một khái niệm xương sốn
 - **Là gì:** Đường trắc địa đồng thời là nghiệm phương trình Euler–Lagrange của phiếm hàm năng lượng $$E[\gamma] = \frac{1}{2}\int \|\gamma'(t)\|^2\,dt$$.
 - **Nghiên cứu gì:** Nối thẳng hình học vi phân với cơ học cổ điển (Nguyên lý tác dụng cực tiểu) và thuyết tương đối rộng (hạt rơi tự do và tia sáng đi theo đường trắc địa của không-thời gian cong). Cần nhớ: mọi đường ngắn nhất đều là đường trắc địa, nhưng một đường trắc địa đủ dài (như đi vòng quá nửa Trái Đất) có thể không còn ngắn nhất toàn cục.
 
+---
+
+### Video ngắn: Geodesics — Đường đi Thẳng nhất trên Mặt cong
+
+{% include reel.html src="dg-0402-geodesics.mp4" caption="Giải mã đường bay vòng qua Alaska, phép vận chuyển song song, sự trôi trên vĩ tuyến 45° Bắc và đường xoắn ốc trên ống trụ." %}
+
 ## 1. Tổng quan
 
 Trong hình học Euclid, đường thẳng là đường đi ngắn nhất giữa hai điểm. Trên một bề mặt cong, không tồn tại "đường thẳng" theo nghĩa thông thường của không gian phẳng; thay vào đó, ta có **đường trắc địa (geodesics)** — những đường cong giữ vai trò tương tự đường thẳng: chúng là đường "thẳng nhất" theo góc nhìn nội tại của bề mặt và ngắn nhất ở phạm vi cục bộ.
