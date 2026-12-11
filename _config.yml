@@ -75,3 +75,6 @@ exclude:
 include:
   - _routes.json
   - _redirects
+
+# Cloudflare Web Analytics (site token, public)
+cloudflare_analytics_token: "5d3d8ecf00884a979f3f00f0e281dafa"
