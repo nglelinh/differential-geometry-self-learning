@@ -49,6 +49,10 @@ Cả ba ánh xạ đều vạch ra cùng một đoạn thẳng, nhưng các đ�
 
 **Nhận xét:** Đạo hàm theo một tham số $$t$$ tùy ý luôn trộn lẫn thông tin về *hình học* và thông tin về *tốc độ*. Vì vậy, cần một cách chọn tham số chuẩn hóa để loại bỏ ảnh hưởng của tốc độ.
 
+### Video ngắn: Tham Số Hóa & Độ Dài Cung
+
+{% include reel.html src="dg-0102-smooth-curves-parametrization.mp4" caption="Tham số hóa đường cong, độ dài cung bất biến, tham số hóa tự nhiên và tính chính quy." %}
+
 ## 3. Độ dài cung: Thước đo tự nhiên
 
 Cách trực tiếp nhất để loại bỏ sự biến thiên của tốc độ là chuẩn hóa tốc độ về hằng số **1 đơn vị độ dài trên 1 đơn vị thời gian**. Khi đó, thời gian di chuyển bằng đúng quãng đường đã đi. Tham số thu được gọi là **độ dài cung**, ký hiệu là $$s$$.

@@ -14,6 +14,10 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | scene file | class | slug | bài |
 |---|---|---|---|
 | `covariant_derivative_polar.py` | `Part1` … `Part8` (ghép bằng `make_covariant_derivative_polar.sh`) | `covariant-derivative-polar` | 12 (chương 6) |
+| `dg_0101_geometry_as_smooth_change.py` | `GeometryAsSmoothChange` | `dg-0101-geometry-as-smooth-change` | 1.1 (chương 1) |
+| `dg_0102_smooth_curves_parametrization.py` | `SmoothCurvesParametrization` | `dg-0102-smooth-curves-parametrization` | 1.2 (chương 1) |
+| `dg_0103_curvature_frenet_frame.py` | `CurvatureFrenetFrame` | `dg-0103-curvature-frenet-frame` | 1.3 (chương 1) |
+| `dg_0104_curves_curvature_constraints.py` | `CurvesCurvatureConstraints` | `dg-0104-curves-curvature-constraints` | 1.4 tùy chọn (chương 1) |
 
 Dựng: mỗi phần một `--media_dir` riêng để các lần dựng song song không đụng nhau, ví dụ
 `manim -qh --frame_rate 30 --disable_caching --media_dir ~/tmp/dg13/hq_p1 covariant_derivative_polar.py Part1`,

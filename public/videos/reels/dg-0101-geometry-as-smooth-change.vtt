@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:01.500 --> 00:00:09.787
+Trong hình học Euclid phẳng, tổng ba góc của một tam giác luôn đúng một trăm tám mươi độ.
+
+2
+00:00:14.000 --> 00:00:22.669
+Nhưng khi chuyển sang mặt cầu, các cạnh phồng lên và tổng ba góc vượt quá một trăm tám mươi độ.
+
+3
+00:00:29.000 --> 00:00:35.938
+Đó là dấu hiệu đầu tiên cho thấy không gian xung quanh chúng ta không hề phẳng.
+
+4
+00:00:38.500 --> 00:00:45.553
+Hãy tưởng tượng một chú kiến bò trên mặt trụ: nhìn từ ba chiều thì nó rất cong.
+
+5
+00:00:52.500 --> 00:00:59.706
+Thế nhưng nếu cắt dọc và trải phẳng mặt trụ ra, mọi khoảng cách đều giữ nguyên.
+
+6
+00:01:06.000 --> 00:01:13.391
+Nghĩa là mặt trụ chỉ cong ngoại tại, còn độ cong nội tại của nó vẫn bằng không.
+
+7
+00:01:15.500 --> 00:01:24.751
+Để nghiên cứu các không gian cong tổng quát, ta dùng phép tính vi phân: phóng to thật gần một điểm.
+
+8
+00:01:30.000 --> 00:01:36.103
+Càng phóng đại, đường cong càng giống một đường thẳng tiếp tuyến tại điểm đó.
+
+9
+00:01:43.500 --> 00:01:49.474
+Đây chính là cầu nối đưa giải tích quen thuộc bước vào thế giới hình học.
+
+10
+00:01:52.500 --> 00:01:58.569
+Ta mô tả đường cong bằng hàm tham số gamma theo thời gian t.
+
+11
+00:02:06.000 --> 00:02:14.098
+Đạo hàm gamma phẩy cho ta vector vận tốc luôn tiếp xúc với quỹ đạo chuyển động.
+
+12
+00:02:21.000 --> 00:02:27.846
+Từ đường cong, Riemann mở rộng lên mặt cong và không gian nhiều chiều.
+
+13
+00:02:32.000 --> 00:02:42.517
+Độ cong Gauss K chia thế giới thành ba dáng: mặt cầu K dương, mặt phẳng K bằng không, và yên ngựa K âm.
+
+14
+00:02:47.000 --> 00:02:55.128
+Chỉ một con số nội tại K đã đủ phân biệt bản chất hình học của cả không gian.

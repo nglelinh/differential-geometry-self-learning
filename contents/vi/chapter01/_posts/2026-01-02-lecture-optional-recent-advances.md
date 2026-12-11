@@ -42,6 +42,10 @@ Trong thị giác máy tính và xử lý ảnh y khoa, đường tâm (centerli
 ![Hệ Frenet–Serret chạy dọc một đường xoắn trên mặt xuyến.](https://upload.wikimedia.org/wikipedia/commons/f/ff/Frenet-Serret-frame_helix_around_torus.gif)
 *Hình 1. Khung $$(\mathbf{T},\mathbf{N},\mathbf{B})$$ chuyển động dọc theo một đường xoắn trên mặt xuyến. Nguồn: Wikimedia Commons (Frenet-Serret-frame helix around torus), giấy phép mở.*
 
+### Video ngắn: Quỹ Đạo Ràng Buộc Độ Cong
+
+{% include reel.html src="dg-0104-curves-curvature-constraints.mp4" caption="Đường Dubins, đường xoắn Clothoid, hệ Bishop và ứng dụng trong xe tự hành." %}
+
 ## Định nghĩa hình thức và ký hiệu
 
 Nhắc lại với đường cong chính quy tham số hóa theo độ dài cung:

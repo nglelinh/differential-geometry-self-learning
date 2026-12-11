@@ -56,6 +56,10 @@ Hình học Vi phân hiện đại, đặc biệt từ công trình của Gauss 
 > - Nếu chỉ căn cứ vào quan sát cục bộ ngay trước mắt (đường chân trời trông thẳng), ta dễ kết luận mặt đất phẳng.
 > - Bằng cách thực hiện các phép đo hình học ở quy mô lớn hơn (như đo tổng ba góc của tam giác lớn hoặc khảo sát hành trình vòng quanh Trái Đất), ta có thể phát hiện độ cong mà không cần quan sát từ ngoài không gian.
 
+### Video ngắn: Biến Đổi Trơn & Độ Cong
+
+{% include reel.html src="dg-0101-geometry-as-smooth-change.mp4" caption="Biến đổi trơn, độ cong nội tại vs ngoại tại và phép tính vi phân trên đường cong." %}
+
 ## 3. Công cụ của chúng ta: Phép tính Vi phân
 
 Phép tính vi phân đóng vai trò trung tâm vì một đối tượng cong dù phức tạp ở quy mô toàn cục vẫn trở nên đơn giản khi xét cục bộ:
