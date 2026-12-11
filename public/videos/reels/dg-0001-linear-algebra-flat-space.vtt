@@ -1,0 +1,57 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:13.488
+Tại sao muốn nghiên cứu một không gian cong phức tạp như bề mặt Trái Đất hay không-thời gian, ta lại phải bắt đầu từ đại số tuyến tính của không gian phẳng?
+
+2
+00:00:16.000 --> 00:00:18.890
+Bí mật nằm ở mặt phẳng tiếp tuyến.
+
+3
+00:00:21.000 --> 00:00:34.451
+Khi phóng to cực đại tại một điểm trên đường cong hay mặt cong, hình học cong biến thành một không gian vector phẳng gọi là không gian tiếp tuyến.
+
+4
+00:00:36.000 --> 00:00:43.279
+Mỗi đại lượng tiếp xúc như vận tốc đều là một vector nằm trong không gian phẳng này.
+
+5
+00:00:43.629 --> 00:00:49.572
+Đi kèm với không gian vector là không gian đối ngẫu gồm các covector.
+
+6
+00:00:50.000 --> 00:01:03.260
+Hãy hình dung covector như một chồng các vạch đồng mức song song: khi đặt một mũi tên vector vào, covector đếm xem mũi tên xuyên qua bao nhiêu vạch.
+
+7
+00:01:06.000 --> 00:01:13.617
+Kết quả là một con số duy nhất bất biến hoàn toàn dù ta chọn hệ tọa độ nào.
+
+8
+00:01:16.000 --> 00:01:20.412
+Tiếp theo là ánh xạ tuyến tính và tích tensor.
+
+9
+00:01:23.000 --> 00:01:39.730
+Ánh xạ tuyến tính biến đổi lưới tọa độ mà vẫn giữ nguyên đường thẳng và tính song song, còn tích tensor ghép các vector và covector thành bộ máy đo đa tuyến tính.
+
+10
+00:01:42.000 --> 00:01:49.785
+Nhưng trong một không gian vector thuần túy, ta chưa hề có thước đo độ dài hay góc.
+
+11
+00:01:52.000 --> 00:01:59.332
+Ta cần đưa vào metric g — một tensor bậc hai đối xứng, xác định dương.
+
+12
+00:02:02.000 --> 00:02:12.763
+Khi hai vector xoay tương đối, chính tích vô hướng từ metric quyết định độ dài của từng mũi tên và góc giữa chúng.
+
+13
+00:02:18.000 --> 00:02:32.382
+Cuối cùng, trị riêng và vector riêng chỉ ra những phương đặc biệt không hề bị xoay khi qua phép biến đổi tuyến tính, mà chỉ bị kéo dãn hoặc co lại.
+
+14
+00:02:35.000 --> 00:02:45.578
+Sau này, chính các phương riêng này sẽ giúp ta tìm ra hướng cong cực đại và cực tiểu tại mọi điểm trên mặt cong!

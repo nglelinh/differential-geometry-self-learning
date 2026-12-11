@@ -114,6 +114,10 @@ Tính đạo hàm riêng $$\frac{\partial F}{\partial y} = 2y$$:
 
 ---
 
+### Video ngắn: Giải tích Đa biến & Ma trận Jacobian
+
+{% include reel.html src="dg-0002-multivariable-calculus-jacobian.mp4" caption="Đạo hàm đa biến như ánh xạ tuyến tính xấp xỉ cục bộ, ý nghĩa hình học của det(J_f), định lý Hàm Ngược và Hàm Ẩn." %}
+
 ## 3. Hai Định lý Nền tảng của Giải tích
 
 Đây là hai kết quả cốt lõi thường dùng để chứng minh các tính chất hình học cục bộ.

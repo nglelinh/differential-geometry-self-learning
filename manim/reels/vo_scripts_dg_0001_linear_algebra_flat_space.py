@@ -1,0 +1,16 @@
+SEGMENTS = [
+    (0.4, "Tại sao muốn nghiên cứu một không gian cong phức tạp như bề mặt Trái Đất hay không-thời gian, ta lại phải bắt đầu từ đại số tuyến tính của không gian phẳng?"),
+    (16.0, "Bí mật nằm ở mặt phẳng tiếp tuyến."),
+    (21.0, "Khi phóng to cực đại tại một điểm trên đường cong hay mặt cong, hình học cong biến thành một không gian vector phẳng gọi là không gian tiếp tuyến."),
+    (36.0, "Mỗi đại lượng tiếp xúc như vận tốc đều là một vector nằm trong không gian phẳng này."),
+    (43.0, "Đi kèm với không gian vector là không gian đối ngẫu gồm các covector."),
+    (50.0, "Hãy hình dung covector như một chồng các vạch đồng mức song song: khi đặt một mũi tên vector vào, covector đếm xem mũi tên xuyên qua bao nhiêu vạch."),
+    (66.0, "Kết quả là một con số duy nhất bất biến hoàn toàn dù ta chọn hệ tọa độ nào."),
+    (76.0, "Tiếp theo là ánh xạ tuyến tính và tích tensor."),
+    (83.0, "Ánh xạ tuyến tính biến đổi lưới tọa độ mà vẫn giữ nguyên đường thẳng và tính song song, còn tích tensor ghép các vector và covector thành bộ máy đo đa tuyến tính."),
+    (102.0, "Nhưng trong một không gian vector thuần túy, ta chưa hề có thước đo độ dài hay góc."),
+    (112.0, "Ta cần đưa vào metric g — một tensor bậc hai đối xứng, xác định dương."),
+    (122.0, "Khi hai vector xoay tương đối, chính tích vô hướng từ metric quyết định độ dài của từng mũi tên và góc giữa chúng."),
+    (138.0, "Cuối cùng, trị riêng và vector riêng chỉ ra những phương đặc biệt không hề bị xoay khi qua phép biến đổi tuyến tính, mà chỉ bị kéo dãn hoặc co lại."),
+    (155.0, "Sau này, chính các phương riêng này sẽ giúp ta tìm ra hướng cong cực đại và cực tiểu tại mọi điểm trên mặt cong!"),
+]
