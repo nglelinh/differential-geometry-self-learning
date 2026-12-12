@@ -53,6 +53,10 @@ $$ \kappa(s) = \| \mathbf{T}'(s) \| = \| \gamma''(s) \| $$
 - $$\kappa$$ nhỏ: Đường cong thoải (bán kính cong lớn).
 - Với đường tròn bán kính $$R$$, độ cong là hằng số $$\kappa = 1/R$$.
 
+### Video ngắn: Hệ Frenet, Độ Cong & Độ Xoắn
+
+{% include reel.html src="dg-0103-curvature-frenet-frame.mp4" caption="Đường tròn mật tiếp, hệ trực chuẩn Frenet {T, N, B}, độ xoắn và công thức Frenet-Serret." %}
+
 ## 3. Hệ Frenet: Hệ quy chiếu gắn với chuyển động
 
 Để mô tả đầy đủ hình học của một đường cong trong không gian 3 chiều, chỉ riêng vector tiếp tuyến $$\mathbf{T}$$ là chưa đủ. Ta xây dựng một hệ trục tọa độ trực chuẩn chuyển động dọc theo đường cong, gọi là **hệ Frenet-Serret** $$\{\mathbf{T}, \mathbf{N}, \mathbf{B}\}$$ (xác định tại các điểm có $$\kappa(s) \neq 0$$):

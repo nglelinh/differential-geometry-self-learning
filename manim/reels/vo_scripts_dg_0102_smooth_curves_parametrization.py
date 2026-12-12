@@ -1,0 +1,15 @@
+SEGMENTS = [
+    (1.5, "Hãy xem hai chất điểm cùng chạy trên một vòng tròn: chất điểm xanh chạy đều, còn chất điểm vàng tăng tốc dần."),
+    (15.5, "Quỹ đạo hình học giống hệt nhau, nhưng chiếc đồng hồ tham số t lại tạo ra hai chuyển động khác hẳn."),
+    (29.0, "Vì vậy, hình học cần một thước đo không phụ thuộc vào cách chọn đồng hồ."),
+    (38.5, "Đó chính là độ dài cung s, tính bằng tích phân độ lớn vector vận tốc theo thời gian."),
+    (53.0, "Dù bạn chạy nhanh hay chậm, chiều dài sợi dây đo được dọc theo đường cong vẫn luôn bất biến."),
+    (67.0, "Từ độ dài cung, ta có thể tái tham số hóa để tốc độ luôn bằng một."),
+    (76.5, "Khi đó, vector tiếp tuyến T theo s luôn là một vector đơn vị có độ dài không đổi."),
+    (91.0, "Mọi gia tốc ảo do bóp ga hay phanh gấp của đồng hồ t đều bị loại bỏ hoàn toàn."),
+    (104.0, "Chỉ còn lại sự thay đổi thuần túy về hướng đi của đường cong."),
+    (113.0, "Vì tích vô hướng T với chính nó bằng một, lấy đạo hàm hai vế ta suy ra T vuông góc với T phẩy."),
+    (128.0, "Gia tốc theo độ dài cung không làm ta đi nhanh hơn, mà chỉ bẻ lái đường đi."),
+    (142.0, "Cuối cùng, hình học vi phân đòi hỏi đường cong phải chính quy, tức vận tốc khác không."),
+    (154.0, "Nếu vận tốc triệt tiêu tại một điểm, đường cong có thể tạo ra mũi nhọn kỳ dị và mất hướng tiếp tuyến."),
+]
