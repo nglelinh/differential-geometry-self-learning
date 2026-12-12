@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 366">
+<defs>
+  <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#1d4ed8"/></marker>
+  <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#059669"/></marker>
+  <marker id="arr-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse"><path d="M 0 1.2 L 10 5 L 0 8.8 z" fill="#7c3aed"/></marker>
+  <linearGradient id="spine-bg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#eff6ff"/>
+    <stop offset="100%" stop-color="#dbeafe"/>
+  </linearGradient>
+</defs>
+<rect x="1.5" y="1.5" width="877" height="363" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="26" y="25" fill="#0f172a" font-size="13.2" font-weight="700" font-family="system-ui, -apple-system, sans-serif">Bản đồ Nhận thức Hình học Vi phân &amp; Giao lộ các Ngành Toán học</text>
+<rect x="522" y="13.5" width="11" height="11" rx="2.5" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="537" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Chặng trong khóa</text>
+<rect x="637" y="13.5" width="11" height="11" rx="2.5" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+<text x="652" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Khóa học liên thông</text>
+<rect x="762" y="13.5" width="11" height="11" rx="2.5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4" stroke-dasharray="2.5,2"/>
+<text x="777" y="23" fill="#334155" font-size="10.4" font-weight="600" font-family="system-ui, -apple-system, sans-serif">Ngành Toán khác</text>
+<rect x="26" y="42" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="123.5" y="62" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Giải tích &amp; Đại số TT</text>
+<text x="123.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Ma trận Jacobi,</text>
+<text x="123.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">covector &amp; dạng bậc hai</text>
+<line x1="123.5" y1="138.0" x2="123.5" y2="113.0" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="26" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="123.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng I · Ch. 00–02</text>
+<text x="123.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đường cong &amp; Bề mặt</text>
+<text x="123.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Khung Frenet, độ</text>
+<text x="123.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">cong κ &amp; độ xoắn τ</text>
+<line x1="223.0" y1="181.0" x2="233.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="123.5" y1="224.0" x2="123.5" y2="249.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="26" y="254" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="123.5" y="274" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Phép tính Biến phân</text>
+<text x="123.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Mặt xà phòng cực</text>
+<text x="123.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">tiểu (độ cong H = 0)</text>
+<rect x="237" y="42" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="334.5" y="62" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tô-pô Vi phân &amp; Đại số</text>
+<text x="334.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Gauss–Bonnet &amp; lớp</text>
+<text x="334.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">đặc trưng Chern</text>
+<line x1="334.5" y1="113.0" x2="334.5" y2="135.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="237" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="334.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng II · Ch. 03–04</text>
+<text x="334.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hình học Nội tại Gauss</text>
+<text x="334.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hai dạng cơ bản</text>
+<text x="334.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; đường trắc địa</text>
+<line x1="434.0" y1="181.0" x2="444.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="334.5" y1="227.0" x2="334.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<rect x="237" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="334.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Phương trình Vi phân</text>
+<text x="334.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hệ ODE trắc địa</text>
+<text x="334.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; PDE dòng Ricci</text>
+<rect x="448" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="545.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hình học Symplectic</text>
+<text x="545.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">2-dạng đóng ω &amp;</text>
+<text x="545.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">cơ học Hamilton</text>
+<line x1="545.5" y1="138.0" x2="545.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="448" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="545.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng III · Ch. 05–07</text>
+<text x="545.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đa tạp &amp; Độ cong Riemann</text>
+<text x="545.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Dạng vi phân, liên</text>
+<text x="545.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">kết &amp; tensor Ricci</text>
+<line x1="645.0" y1="181.0" x2="655.0" y2="181.0" stroke="#1d4ed8" stroke-width="2.0" marker-end="url(#arr-blue)"/>
+<line x1="545.5" y1="224.0" x2="545.5" y2="249.0" stroke="#059669" stroke-width="1.6" marker-end="url(#arr-green)"/>
+<rect x="448" y="254" width="195" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+<text x="545.5" y="274" fill="#065f46" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Tối ưu trên Đa tạp</text>
+<text x="545.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Riemannian Gradient</text>
+<text x="545.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Descent / Geoopt</text>
+<rect x="659" y="42" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="756.5" y="62" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Lý thuyết Biểu diễn Lie</text>
+<text x="756.5" y="80" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đối xứng liên tục</text>
+<text x="756.5" y="94" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">&amp; định lý Noether</text>
+<line x1="756.5" y1="138.0" x2="756.5" y2="113.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="659" y="140" width="195" height="82" rx="9" fill="url(#spine-bg)" stroke="#1d4ed8" stroke-width="1.8"/>
+<text x="756.5" y="159" fill="#1d4ed8" font-size="10.0" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Chặng IV · Ch. 08–09</text>
+<text x="756.5" y="178" fill="#0f172a" font-size="11.8" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Nhóm Lie &amp; Ứng dụng</text>
+<text x="756.5" y="195" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">SO(3), SE(3),</text>
+<text x="756.5" y="209" fill="#334155" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">tương đối rộng &amp; AI</text>
+<line x1="756.5" y1="224.0" x2="756.5" y2="249.0" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#arr-purple)"/>
+<rect x="659" y="254" width="195" height="66" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,2.5"/>
+<text x="756.5" y="274" fill="#5b21b6" font-size="11.3" font-weight="700" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Hình học Thông tin</text>
+<text x="756.5" y="292" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đa tạp xác suất &amp;</text>
+<text x="756.5" y="306" fill="#475569" font-size="9.8" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">metric Fisher–Rao</text>
+<line x1="26" y1="333" x2="854" y2="333" stroke="#e2e8f0" stroke-width="1"/>
+<text x="440.0" y="351" fill="#475569" font-size="10.6" font-weight="500" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">Đầu vào: Giải tích nhiều biến &amp; Đại số tuyến tính  •  Trục thống nhất: Độ cong nội tại Gauss &amp; Định lý Gauss–Bonnet</text>
+</svg>

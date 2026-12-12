@@ -33,7 +33,7 @@ Bước chuyển từ hình học Euclid tĩnh sang giải tích trên đường
 ## Phần II. Đa tạp, Tensor, Liên kết và Đối xứng (Chương 05–08)
 
 ### [Chương 05: Dạng vi phân và Giải tích ngoài]({{ site.baseurl }}/contents/vi/chapter05/) (2 bài)
-Tích ngoài (*wedge product*), đạo hàm ngoài $$d$$, mối liên hệ với các định lý tích phân cổ điển và ứng dụng đại số Clifford trong mạng nơ-ron đẳng biến.
+Tích ngoài (*wedge product*), đạo hàm ngoài $d$, mối liên hệ với các định lý tích phân cổ điển và ứng dụng đại số Clifford trong mạng nơ-ron đẳng biến.
 
 ### [Chương 06: Tensor và Liên kết]({{ site.baseurl }}/contents/vi/chapter06/) (3 bài)
 Trường tensor trên đa tạp, ký hiệu Christoffel, **liên kết và đạo hàm hiệp biến** giúp dịch chuyển song song vector trên không gian cong mà không lệ thuộc hệ tọa độ nhúng.
@@ -42,7 +42,7 @@ Trường tensor trên đa tạp, ký hiệu Christoffel, **liên kết và đ�
 Tensor độ cong Riemann, độ cong thiết diện và độ cong Ricci, cấu trúc đa tạp Riemann, cùng các thuật toán tối ưu hóa trực tiếp trên đa tạp như Riemannian Adam và Geoopt.
 
 ### [Chương 08: Nhóm Lie và Vật lý]({{ site.baseurl }}/contents/vi/chapter08/) (3 bài)
-Nhóm Lie và đại số Lie ($$SO(3)$$, $$SE(3)$$), đối xứng liên tục, hình học không–thời gian của thuyết tương đối rộng và ứng dụng trong động học robot.
+Nhóm Lie và đại số Lie ($SO(3)$, $SE(3)$), đối xứng liên tục, hình học không–thời gian của thuyết tương đối rộng và ứng dụng trong động học robot.
 
 ---
 
