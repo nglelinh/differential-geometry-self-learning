@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:07.542
+Một mạng xã hội hay một phân tử hóa học không nằm trong không gian ba chiều, cũng không có mặt phẳng tiếp tuyến hay véc-tơ pháp tuyến.
+
+2
+00:00:15.000 --> 00:00:21.376
+Vậy tại sao giới trí tuệ nhân tạo lại phát hiện độ cong nội tại của đồ thị chính là thủ phạm gây tắc nghẽn trong mạng nơ-ron đồ thị?
+
+3
+00:00:36.000 --> 00:00:42.198
+Để đo độ cong không cần tọa độ, nhà toán học Ô-li-vi-ê so sánh hai đám mây xác suất quanh hai đỉnh kề nhau i và j.
+
+4
+00:00:53.500 --> 00:01:00.864
+Khoảng cách vận chuyển tối ưu W một cho biết hai đám mây lân cận chồng lấp hay tách xa nhau, từ đó định nghĩa độ cong Ô-li-vi-ê Ríc-xi.
+
+5
+00:01:17.000 --> 00:01:22.856
+Trên một tam giác khép kín, hai đỉnh chung một hàng xóm nên đám mây rất gần nhau. Độ cong dương bằng cộng một phần hai!
+
+6
+00:01:33.500 --> 00:01:40.258
+Khi mạng nơ-ron truyền tin qua nhiều tam giác như vậy, đặc trưng bị trộn quá nhanh khiến mọi nút trở nên na ná nhau, gọi là làm mượt quá mức.
+
+7
+00:01:55.000 --> 00:02:02.181
+Ngược lại, xét một cạnh cầu nối hai cụm cây phân nhánh. Hai đám mây lân cận bị kéo giãn ra hai đầu nên độ cong âm bằng trừ hai phần ba!
+
+8
+00:02:12.000 --> 00:02:17.193
+Thông tin khổng lồ từ các nhánh xa phải dồn qua đúng một cạnh cầu chật hẹp, gây ra hiện tượng nén thông tin quá mức.
+
+9
+00:02:31.000 --> 00:02:37.029
+Thuật toán dòng chảy Ríc-xi rời rạc giải quyết bằng cách thêm một cạnh tắt băng qua cổ chai có độ cong âm sâu nhất.
+
+10
+00:02:46.000 --> 00:02:51.720
+Ngay lập tức, dòng thông tin được khơi thông, nối liền hai trăm năm hình học nội tại của Gau-xơ với trí tuệ nhân tạo hiện đại.
+
+11
+00:02:55.000 --> 00:02:58.314
+Đọc bài đọc thêm chi tiết bên dưới để tự tay tính độ cong cho đồ thị.

@@ -51,6 +51,10 @@ kèm theo điều kiện ban đầu $$x(0) = x_0$$.
 - $$X(x(t))$$ là vector vận tốc của trường tại vị trí đó.
 - Đường cong $$x(t)$$ được gọi là **đường cong tích phân (integral curve)** của trường vector $$X$$: tại mọi điểm trên quỹ đạo, vector tiếp tuyến của đường cong trùng với vector của trường $$X$$.
 
+### Video ngắn: Phương trình Vi phân & Dòng chảy trên Đa tạp
+
+{% include reel.html src="dg-0004-ode-flows-manifolds.mp4" caption="Trường vector, đường tích phân, định lý Picard-Lindelöf và dòng chảy một tham số trên không gian cong." %}
+
 ## 3. Định lý Tồn tại và Duy nhất (Picard-Lindelöf)
 
 Đây là kết quả trung tâm của lý thuyết phương trình vi phân thường, đảm bảo tính xác định cục bộ của nghiệm.

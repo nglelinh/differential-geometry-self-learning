@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:01.500 --> 00:00:08.624
+Trong thực tế, xe tự hành hay máy bay không thể bẻ lái vuông góc tức thời.
+
+2
+00:00:14.500 --> 00:00:22.502
+Góc đánh lái tối đa áp đặt một ràng buộc độ cong: bán kính quay phải lớn hơn R min.
+
+3
+00:00:28.500 --> 00:00:35.480
+Hình học vi phân chính là công cụ để thiết kế quỹ đạo tối ưu dưới giới hạn này.
+
+4
+00:00:38.500 --> 00:00:47.076
+Cách cổ điển nhất là đường Dubins, ghép nối các cung tròn bán kính cực tiểu với đoạn thẳng.
+
+5
+00:00:53.000 --> 00:01:01.043
+Đường Dubins là đường đi ngắn nhất, nhưng độ cong bị nhảy bậc đột ngột tại điểm nối.
+
+6
+00:01:06.500 --> 00:01:13.194
+Với tàu cao tốc hay xe chạy nhanh, cú giật độ cong đó rất nguy hiểm.
+
+7
+00:01:16.000 --> 00:01:24.717
+Giải pháp mượt mà hơn là đường xoắn Clothoid, nơi độ cong tăng tuyến tính theo độ dài cung.
+
+8
+00:01:31.000 --> 00:01:39.618
+Tài xế chỉ cần xoay vô lăng đều tay, gia tốc ngang tăng lên êm ái không bị giật cục.
+
+9
+00:01:52.500 --> 00:02:03.420
+Khi dựng đường ống hay điều khiển camera ba chiều, hệ Frenet lại gặp lỗi lật ngược tại điểm uốn có độ cong bằng không.
+
+10
+00:02:08.000 --> 00:02:16.647
+Để khắc phục, người ta dùng hệ Bishop vận chuyển song song giúp khung trục xoay mượt liên tục.
+
+11
+00:02:30.000 --> 00:02:40.678
+Từ xe tự hành, đường sắt cao tốc đến đồ họa máy tính, ràng buộc độ cong đã biến lý thuyết thành công nghệ.

@@ -1,0 +1,15 @@
+SEGMENTS = [
+    (1.5, "Khi đường cong đã chạy với tốc độ đơn vị, độ lớn của T phẩy chính là độ cong kappa."),
+    (15.0, "Tại khúc cua gắt, đường tròn mật tiếp thu nhỏ lại vì bán kính cong R bằng nghịch đảo của kappa."),
+    (29.0, "Độ cong cho ta biết đường cong đang uốn mạnh đến mức nào tại từng điểm."),
+    (38.5, "Trong không gian ba chiều, ta gắn vào điểm chuyển động bộ ba trực chuẩn Frenet gồm T, N và B."),
+    (53.0, "T chỉ hướng tiếp tuyến, N chỉ vào tâm uốn cong, còn B là tích có hướng vuông góc với cả hai."),
+    (67.0, "Cả hệ quy chiếu này cùng xoay nhịp nhàng theo từng bước chuyển động."),
+    (76.5, "Nếu đường cong không nằm yên trong một mặt phẳng, nó sẽ vặn mình thoát ra ngoài theo chiều thứ ba."),
+    (91.0, "Tốc độ rời khỏi mặt phẳng mật tiếp đó được đo bằng độ xoắn tau."),
+    (104.0, "Tau bằng không khi đường cong phẳng, và khác không khi nó xoắn lên như lò xo."),
+    (113.5, "Ba phương trình Frenet Serret gói gọn toàn bộ chuyển động quay của T, N, B vào một ma trận phản đối xứng."),
+    (129.0, "Tính phản đối xứng bảo đảm ba trục luôn vuông góc và giữ nguyên độ dài đơn vị."),
+    (149.5, "Và điều kỳ diệu nhất là Định lý Cơ bản: chỉ cần biết cặp hàm kappa và tau theo độ dài cung."),
+    (165.0, "Bạn có thể tái dựng lại duy nhất hình dáng của đường cong trong không gian ba chiều."),
+]

@@ -1,0 +1,16 @@
+SEGMENTS = [
+    (1.5, "Trong hình học Euclid phẳng, tổng ba góc của một tam giác luôn đúng một trăm tám mươi độ."),
+    (14.0, "Nhưng khi chuyển sang mặt cầu, các cạnh phồng lên và tổng ba góc vượt quá một trăm tám mươi độ."),
+    (29.0, "Đó là dấu hiệu đầu tiên cho thấy không gian xung quanh chúng ta không hề phẳng."),
+    (38.5, "Hãy tưởng tượng một chú kiến bò trên mặt trụ: nhìn từ ba chiều thì nó rất cong."),
+    (52.5, "Thế nhưng nếu cắt dọc và trải phẳng mặt trụ ra, mọi khoảng cách đều giữ nguyên."),
+    (66.0, "Nghĩa là mặt trụ chỉ cong ngoại tại, còn độ cong nội tại của nó vẫn bằng không."),
+    (75.5, "Để nghiên cứu các không gian cong tổng quát, ta dùng phép tính vi phân: phóng to thật gần một điểm."),
+    (90.0, "Càng phóng đại, đường cong càng giống một đường thẳng tiếp tuyến tại điểm đó."),
+    (103.5, "Đây chính là cầu nối đưa giải tích quen thuộc bước vào thế giới hình học."),
+    (112.5, "Ta mô tả đường cong bằng hàm tham số gamma theo thời gian t."),
+    (126.0, "Đạo hàm gamma phẩy cho ta vector vận tốc luôn tiếp xúc với quỹ đạo chuyển động."),
+    (141.0, "Từ đường cong, Riemann mở rộng lên mặt cong và không gian nhiều chiều."),
+    (152.0, "Độ cong Gauss K chia thế giới thành ba dáng: mặt cầu K dương, mặt phẳng K bằng không, và yên ngựa K âm."),
+    (167.0, "Chỉ một con số nội tại K đã đủ phân biệt bản chất hình học của cả không gian."),
+]
