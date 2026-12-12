@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:17.525
+Làm thế nào một mũi tên vận tốc nhỏ bé tại từng điểm lại có thể vạch ra cả quỹ đạo chuyển động của một hành tinh hay một hạt sáng? Đó chính là sức mạnh của phương trình vi phân.
+
+2
+00:00:17.875 --> 00:00:26.945
+Trong bài toán Cauchy, ta chỉ cần biết vị trí xuất phát ban đầu và trường vector vận tốc xung quanh.
+
+3
+00:00:27.295 --> 00:00:37.832
+Đi theo đúng hướng mũi tên tại mỗi khoảnh khắc, điểm chuyển động sẽ tự động vẽ ra một đường cong tích phân mượt mà.
+
+4
+00:00:42.000 --> 00:00:47.665
+Nhưng liệu quỹ đạo này có luôn tồn tại và là duy nhất hay không?
+
+5
+00:00:50.000 --> 00:01:04.955
+Định lý Picard–Lindelöf cho biết: chỉ cần trường vector thỏa mãn điều kiện Lipschitz, tức là không thay đổi quá gắt, thì nghiệm luôn tồn tại và duy nhất.
+
+6
+00:01:07.000 --> 00:01:19.793
+Về mặt hình học, điều đó có nghĩa là hai quỹ đạo không bao giờ cắt nhau — còn nếu thiếu Lipschitz, quỹ đạo có thể rẽ nhánh hỗn loạn.
+
+7
+00:01:22.000 --> 00:01:35.165
+Với phương trình cấp hai như dao động hay lực hấp dẫn, ta chỉ cần đặt vận tốc làm biến mới để biến nó thành hệ cấp một trong mặt phẳng pha.
+
+8
+00:01:42.000 --> 00:01:51.683
+Mỗi điểm trên mặt phẳng pha chứa đủ cả vị trí lẫn vận tốc, tạo thành một dòng chảy trơn tru.
+
+9
+00:01:58.000 --> 00:02:10.388
+Khi cho tất cả các điểm xuất phát cùng di chuyển đồng loạt theo thời gian t, ta thu được khái niệm dòng chảy phi t của trường vector.
+
+10
+00:02:15.000 --> 00:02:25.480
+Dòng chảy này biến đổi cả vùng không gian như một dòng sông trơn tru mà không làm rách hay chồng chéo các điểm.
+
+11
+00:02:32.000 --> 00:02:45.990
+Trong hình học vi phân, chính dòng chảy và phương trình vi phân cấp hai là chìa khóa để tìm đường trắc địa ngắn nhất trên mặt cong và định nghĩa đạo hàm Lie!

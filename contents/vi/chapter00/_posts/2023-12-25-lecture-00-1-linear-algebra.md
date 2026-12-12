@@ -53,6 +53,10 @@ Theo trực giác hình học, ta có thể hình dung các vector như những 
 > Để ký hiệu ngắn gọn hơn, ta bỏ dấu tổng $$\sum$$. Khi một chỉ số xuất hiện hai lần trong cùng một số hạng (một chỉ số trên, một chỉ số dưới), ta mặc định lấy tổng theo chỉ số đó:
 > $$\mathbf{v} = v^i \mathbf{e}_i \equiv \sum_{i=1}^n v^i \mathbf{e}_i$$.
 
+### Video ngắn: Trực quan Không gian Vector & Định thức
+
+{% include reel.html src="dg-0001-linear-algebra-flat-space.mp4" caption="Trực quan hóa không gian phẳng R^n, tổ hợp tuyến tính, phép biến đổi ma trận và ý nghĩa hình học của định thức." %}
+
 ## 3. Không gian Đối ngẫu (Dual Space)
 
 Đây là khái niệm mà nhiều người mới học thường gặp khó khăn, nhưng lại giữ vai trò trung tâm trong Hình học Vi phân.

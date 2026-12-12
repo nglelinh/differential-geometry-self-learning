@@ -28,6 +28,12 @@ Làm sao một ý tưởng ra đời từ đo đạc bề mặt Trái Đất nă
 - **Là gì:** Phiên bản số của phương trình dòng chảy Ricci $$\partial_t g_{ij} = -2\mathrm{Ric}_{ij}$$ dùng để "tái đi dây" (rewiring) đồ thị: thêm cạnh tắt để giải tỏa cổ chai ở vùng $$\kappa \ll 0$$ và tỉa bớt cạnh dư thừa ở vùng $$\kappa \gg 0$$.
 - **Nghiên cứu gì:** Biến đổi hình học của đồ thị đầu vào trước khi huấn luyện GNN, giống như cách dòng chảy Ricci trong toán thuần túy làm trơn đều độ cong của đa tạp.
 
+---
+
+### Video ngắn: Độ cong Ollivier–Ricci & Dòng chảy Ricci trên Đồ thị
+
+{% include reel.html src="dg-0403-graph-ricci-flow.mp4" caption="Từ hình học nội tại của Gauss đến độ cong Ollivier–Ricci, hiện tượng over-smoothing/over-squashing và tái đi dây đồ thị (SDRF, BORF)." %}
+
 ## Tổng quan
 
 Theorema Egregium khẳng định độ cong Gauss $$K$$ có thể xác định hoàn toàn từ các phép đo *nội tại* trên bề mặt mà không cần biết đến không gian bao ngoài; còn đường trắc địa là những đường "thẳng nhất" theo góc nhìn nội tại ấy. Bài đọc thêm này giữ nguyên nền tảng lý thuyết đó và giới thiệu cách lĩnh vực học biểu diễn trên đồ thị (2022–2023) vận dụng các khái niệm độ cong nội tại để phân tích hiện tượng *nghẽn thông tin* trong mạng nơ-ron đồ thị (GNN).

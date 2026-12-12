@@ -27,6 +27,12 @@ Vào năm 1827, sau nhiều năm vất vả đi đo đạc trắc địa khắp 
 - **Là gì:** Định lý khẳng định $$K$$ biểu diễn được hoàn toàn theo $$E, F, G$$ và các đạo hàm riêng đến cấp hai của chúng, không cần $$L, M, N$$.
 - **Nghiên cứu gì:** Khai sinh **hình học nội tại (intrinsic geometry)**. Nhờ Gauss, học trò của ông là Bernhard Riemann nhận ra ta không cần nhúng vũ trụ 4 chiều vào một không gian 5 chiều nào cả — chỉ cần trang bị cho đa tạp một tensor metric $$g_{ij}$$ là đủ để định nghĩa độ cong ngay từ bên trong!
 
+---
+
+### Video ngắn: Ánh xạ Gauss & Định lý Theorema Egregium
+
+{% include reel.html src="dg-0401-theorema-egregium.mp4" caption="Trực quan hóa ánh xạ Gauss lên mặt cầu đơn vị, nghịch lý uốn tờ giấy thành ống trụ (K = 0) và Định lý Đáng kinh ngạc của Gauss." %}
+
 ## 1. Tổng quan
 
 Bài giảng này trình bày một trong những kết quả trung tâm của hình học vi phân: *Theorema Egregium* (Định lý Đáng chú ý / Định lý Xuất sắc) do Carl Friedrich Gauss công bố năm 1827. Định lý này thay đổi căn bản cách nhìn về hình học bề mặt.
