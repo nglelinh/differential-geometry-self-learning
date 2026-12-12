@@ -19,7 +19,13 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | `dg_0002_multivariable_calculus_jacobian.py` | `MultivariableCalculusJacobian` | `dg-0002-multivariable-calculus-jacobian` | 0.2 (chương 0) |
 | `dg_0003_topology_manifolds.py` | `TopologyManifolds` | `dg-0003-topology-manifolds` | 0.3 (chương 0) |
 | `dg_0004_ode_flows_manifolds.py` | `OdeFlowsManifolds` | `dg-0004-ode-flows-manifolds` | 0.4 (chương 0) |
+| `dg_0403_graph_ricci_flow.py` | `GraphRicciFlowReel` | `dg-0403-graph-ricci-flow` | Tùy chọn (chương 4) |
+| `dg_0402_geodesics.py` | `GeodesicsReel` | `dg-0402-geodesics` | 9 (chương 4) |
+| `dg_0401_theorema_egregium.py` | `TheoremaEgregiumReel` | `dg-0401-theorema-egregium` | 8 (chương 4) |
 
 Dựng: mỗi phần một `--media_dir` riêng để các lần dựng song song không đụng nhau, ví dụ
 `manim -qh --frame_rate 30 --disable_caching --media_dir ~/tmp/dg13/hq_p1 covariant_derivative_polar.py Part1`,
 rồi `MEDIA=~/tmp/dg13 ./make_covariant_derivative_polar.sh` (crf 24).
+
+- `sat_math_kit.py`: bộ giao diện Satellite Math 9:16 (1080x1920, 24 fps, không LaTeX).
+- `dub_vieneu_48k.py`: lồng tiếng offline VieNeu (`v3turbo`, Hải Đăng, 48000 Hz) + nhạc nền nhẹ.
