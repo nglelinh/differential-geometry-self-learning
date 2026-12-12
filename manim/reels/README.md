@@ -23,6 +23,9 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | `dg_0102_smooth_curves_parametrization.py` | `SmoothCurvesParametrization` | `dg-0102-smooth-curves-parametrization` | 1.2 (chương 1) |
 | `dg_0103_curvature_frenet_frame.py` | `CurvatureFrenetFrame` | `dg-0103-curvature-frenet-frame` | 1.3 (chương 1) |
 | `dg_0104_curves_curvature_constraints.py` | `CurvesCurvatureConstraints` | `dg-0104-curves-curvature-constraints` | 1.4 tùy chọn (chương 1) |
+| `dg_0201_space_curves_helix_knots.py` | `SpaceCurvesHelixKnots` | `dg-0201-space-curves-helix-knots` | Đường cong trong không gian (chương 2) |
+| `dg_0202_surfaces_tangent_normal.py` | `SurfacesTangentNormal` | `dg-0202-surfaces-tangent-normal` | Bề mặt & bản đồ (chương 2) |
+| `dg_0203_implicit_surfaces_gaussian_splatting.py` | `ImplicitSurfacesGaussianSplatting` | `dg-0203-implicit-surfaces-gaussian-splatting` | Bề mặt ẩn & Gaussian Splatting (chương 2) |
 | `dg_0401_theorema_egregium.py` | `TheoremaEgregiumReel` | `dg-0401-theorema-egregium` | 8 (chương 4) |
 | `dg_0402_geodesics.py` | `GeodesicsReel` | `dg-0402-geodesics` | 9 (chương 4) |
 | `dg_0403_graph_ricci_flow.py` | `GraphRicciFlowReel` | `dg-0403-graph-ricci-flow` | Tùy chọn (chương 4) |
