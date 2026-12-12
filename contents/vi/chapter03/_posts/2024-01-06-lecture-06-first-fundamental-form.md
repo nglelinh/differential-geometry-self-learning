@@ -39,6 +39,10 @@ Mọi đại lượng tính được *chỉ từ $$E, F, G$$* thuộc về **hì
 
 ---
 
+### Video ngắn: Dạng Cơ bản Thứ nhất & Metric
+
+{% include reel.html src="dg-0301-first-fundamental-form.mp4" caption="Trực quan hóa Dạng Cơ bản Thứ nhất (Metric tensor), đo độ dài, diện tích mặt cong và hình học nội tại đẳng cự." %}
+
 ## 2. Dạng Cơ bản Thứ nhất: Tensor Metric
 
 ### 2.1. Ý tưởng trực giác

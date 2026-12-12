@@ -45,6 +45,10 @@ Trên máy tính, các phiên bản rời rạc của độ cong — góc thiế
 ![Dấu của độ cong Gauss trên các mặt mẫu.](https://upload.wikimedia.org/wikipedia/commons/6/61/Gaussian_curvature.svg)
 *Hình 1. Dấu của độ cong Gauss $$K$$ trên các mặt mẫu (cong âm, phẳng/triển khai được và cong dương), phản ánh dấu của tích hai độ cong chính khi chéo hóa dạng thứ hai đối với dạng thứ nhất. Nguồn: Wikimedia Commons, giấy phép mở.*
 
+### Video ngắn: Độ cong Rời rạc & Neural Jacobian
+
+{% include reel.html src="dg-0303-discrete-curvature-jacobian.mp4" caption="Trực quan hóa độ cong Gauss rời rạc qua góc thiếu trên lưới tam giác, ánh xạ gần đẳng cự và trường Neural Jacobian." %}
+
 ## Định nghĩa hình thức và ký hiệu
 
 Trong một tham số hóa địa phương, dạng cơ bản thứ nhất có dạng:

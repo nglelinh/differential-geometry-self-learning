@@ -26,6 +26,9 @@ Chỉ dựng trên máy của Linh (môi trường `~/teaching/.venv-manim`, Man
 | `dg_0201_space_curves_helix_knots.py` | `SpaceCurvesHelixKnots` | `dg-0201-space-curves-helix-knots` | Đường cong trong không gian (chương 2) |
 | `dg_0202_surfaces_tangent_normal.py` | `SurfacesTangentNormal` | `dg-0202-surfaces-tangent-normal` | Bề mặt & bản đồ (chương 2) |
 | `dg_0203_implicit_surfaces_gaussian_splatting.py` | `ImplicitSurfacesGaussianSplatting` | `dg-0203-implicit-surfaces-gaussian-splatting` | Bề mặt ẩn & Gaussian Splatting (chương 2) |
+| `dg_0301_first_fundamental_form.py` | `FirstFundamentalForm` | `dg-0301-first-fundamental-form` | 6 (chương 3) |
+| `dg_0302_second_fundamental_form.py` | `SecondFundamentalForm` | `dg-0302-second-fundamental-form` | 7 (chương 3) |
+| `dg_0303_discrete_curvature_jacobian.py` | `DiscreteCurvatureJacobian` | `dg-0303-discrete-curvature-jacobian` | tùy chọn (chương 3) |
 | `dg_0401_theorema_egregium.py` | `TheoremaEgregiumReel` | `dg-0401-theorema-egregium` | 8 (chương 4) |
 | `dg_0402_geodesics.py` | `GeodesicsReel` | `dg-0402-geodesics` | 9 (chương 4) |
 | `dg_0403_graph_ricci_flow.py` | `GraphRicciFlowReel` | `dg-0403-graph-ricci-flow` | Tùy chọn (chương 4) |
