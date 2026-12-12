@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:01.000 --> 00:00:15.648
+Từ chiếc lò xo bút bi đến chuỗi xoắn kép DNA, thiên nhiên rất chuộng một hình dáng đặc biệt trong không gian ba chiều: đường xoắn ốc Helix.
+
+2
+00:00:16.000 --> 00:00:28.801
+Điểm kỳ diệu của đường xoắn ốc là cả độ cong kappa lẫn độ xoắn tau đều là hằng số không đổi tại mọi điểm dọc theo đường đi.
+
+3
+00:00:37.500 --> 00:00:52.133
+Bây giờ hãy xét một đường cong đóng kín bất kỳ. Khi ta đi hết một vòng, vector tiếp tuyến đơn vị T luôn quay đủ ít nhất một vòng trên mặt cầu đơn vị.
+
+4
+00:00:54.000 --> 00:01:06.289
+Chính tính chất đóng kín này dẫn tới Định lý Fenchel: tổng độ cong dọc theo một đường cong đóng luôn lớn hơn hoặc bằng hai pi.
+
+5
+00:01:14.000 --> 00:01:27.824
+Dấu bằng hai pi chỉ xảy ra khi đường cong là một đường tròn phẳng hoàn hảo. Càng uốn lượn gấp khúc, tổng độ cong càng vượt xa ngưỡng hai pi.
+
+6
+00:01:32.000 --> 00:01:43.784
+Điều gì xảy ra nếu sợi dây tự thắt nút vào chính nó như nút ba lá Trefoil, không thể tháo rời nếu không cắt đứt?
+
+7
+00:01:51.000 --> 00:02:03.229
+Định lý Fáry Milnor khẳng định mọi đường cong thắt nút đều phải bẻ cong nhiều gấp đôi: tổng độ cong luôn lớn hơn hẳn bốn pi.
+
+8
+00:02:08.000 --> 00:02:21.308
+Nói cách khác, muốn tạo thành một nút thắt bền vững trong không gian hay trong phân tử sinh học, bạn bắt buộc phải trả giá bằng độ cong tối thiểu.
+
+9
+00:02:27.500 --> 00:02:41.474
+Cuối cùng là đường cong Viviani, tạo thành từ giao tuyến giữa một mặt cầu bán kính R và một hình trụ có đường kính R đi xuyên lệch tâm qua mặt cầu.
+
+10
+00:02:43.000 --> 00:02:56.915
+Quỹ đạo giao tuyến uốn thành một vòng số tám tuyệt đẹp nằm trọn trên mặt cầu, minh họa cách hai mặt cong giao nhau sinh ra đường cong ba chiều.
+
+11
+00:02:57.265 --> 00:03:03.709
+Tổng độ cong chính là cây cầu nối hình học cục bộ với cấu trúc toàn cục và tô pô nút thắt.

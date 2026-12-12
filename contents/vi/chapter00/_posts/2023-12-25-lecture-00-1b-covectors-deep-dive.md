@@ -84,6 +84,10 @@ $$ df(\mathbf{v}) = \nabla f \cdot \mathbf{v} = \text{Đạo hàm có hướng c
 
 **Đường đồng mức (Level sets):** Các mặt phẳng song song biểu diễn covector $$df$$ tại một điểm chính là xấp xỉ tuyến tính của các đường đồng mức (mặt đồng mức) của hàm $$f$$ quanh điểm đó.
 
+### Video ngắn: Covector & Không gian Đối ngẫu
+
+{% include reel.html src="dg-0001b-covectors-dual-space.mp4" caption="Hiểu covector như thước đo theo các đường đồng mức, phân biệt vector phản biến, covector hiệp biến và vi phân df." %}
+
 ## 3. Không gian Đối ngẫu $$V^*$$
 
 ### 3.1. Định nghĩa

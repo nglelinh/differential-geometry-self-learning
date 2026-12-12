@@ -51,6 +51,10 @@ Một không gian tô-pô là một tập hợp $$X$$ đi kèm với một họ 
 - **Không gian Metric:** Được trang bị một hàm khoảng cách $$d(x, y)$$. Mọi không gian metric đều sinh ra một không gian tô-pô tự nhiên (với các tập mở được xây dựng từ các hình cầu mở).
 - **Không gian Tô-pô:** Tổng quát hơn, không đòi hỏi phải có thước đo khoảng cách. Chẳng hạn, một mạng xã hội có thể xem xét theo quan hệ lân cận (bạn bè của bạn bè) mà không cần một hàm khoảng cách theo nghĩa hình học thông thường.
 
+### Video ngắn: Tô-pô Đại cương & Đa tạp
+
+{% include reel.html src="dg-0003-topology-manifolds.mp4" caption="Từ biến dạng liên tục không xé rách, tập mở, bất biến tô-pô đến cách ghép các bản đồ phẳng thành đa tạp trơn." %}
+
 ## 3. Tính Liên tục và Phép Đồng phôi
 
 ### 3.1. Ánh xạ Liên tục (Continuous Map)
