@@ -74,6 +74,14 @@ Trong hình học vi phân, ta phân biệt rõ thành phần của vector (vi�
 
 Tensor kết hợp cả hai loại thành phần trên. Ký hiệu chỉ số giúp theo dõi rõ bản chất từng đại lượng và bảo đảm các phương trình vật lý giữ nguyên dạng khi đổi hệ tọa độ.
 
+#### Video trực quan (6 phút 09 giây): Tensor là gì & Quy ước Tổng Einstein
+
+<div class="explainer-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:480px;height:auto;aspect-ratio:4/5;border-radius:10px;background:#050508;" src="{{ site.baseurl }}/public/videos/reels/dg-0611-what-is-a-tensor-einstein-notation.mp4"></video>
+</div>
+
+Video giải thích trực quan bản chất của **Tensor** và cách sử dụng thành thạo **quy ước tổng Einstein** ($$\vec{v}(\phi) = v^\mu \phi_\mu$$, chỉ số trên/dưới phản biến – hiệp biến, nâng hạ chỉ số bằng ten-xơ metric $$\eta_{\mu\nu}$$ và co rút chỉ số đa tuyến tính).
+
 ## 3. Định nghĩa Hình thức và Ký hiệu
 
 ### 3.1. Không gian Đối ngẫu (Dual Space)
