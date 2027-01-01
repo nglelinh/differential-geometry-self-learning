@@ -15,6 +15,9 @@
   <nav class="sidebar-nav tex2jax_ignore" aria-label="{% if current_lang == 'vi' %}Điều hướng khóa học{% else %}Course{% endif %}">
     <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">{% t home
       %}</a>
+    <a class="sidebar-nav-item{% if page.url contains '/explore/' %} active{% endif %}" href="{{ '/explore/' | relative_url }}{% if current_lang == 'en' %}?lang=en{% endif %}">
+      <span class="sidebar-nav-label">{% if current_lang == 'en' %}Interactive Explorer{% else %}Khám phá tương tác{% endif %}</span>
+    </a>
 
     {% comment %}
     Chapter entries come from chapter index pages. Each submenu is every
